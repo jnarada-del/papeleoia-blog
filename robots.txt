@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jnarada-del.github.io/papeleoia-blog/sitemap-index.xml
