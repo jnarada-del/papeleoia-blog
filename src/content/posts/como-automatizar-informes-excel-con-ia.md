@@ -8,7 +8,7 @@ tags:
   - automatizacion
   - productividad
   - prompts
-draft: false
+draft: true
 ---
 
 Preparar informes semanales suele ser una de las tareas más repetitivas en cualquier oficina: exportar archivos CSV, limpiar columnas vacías, unificar formatos de fecha y redactar un resumen para el equipo. Con un flujo bien diseñado, puedes reducir ese trabajo de dos horas a menos de quince minutos.
