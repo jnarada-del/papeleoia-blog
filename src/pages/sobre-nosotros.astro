@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { CATEGORIES, SITE_CONFIG } from '../lib/posts';
+import { CATEGORIES, SITE_CONFIG, withBase } from '../lib/posts';
 ---
 
 <BaseLayout
@@ -43,7 +43,7 @@ import { CATEGORIES, SITE_CONFIG } from '../lib/posts';
       </p>
       <p>
         Si tienes sugerencias de temas o colaboraciones, puedes escribirnos desde nuestra
-        página de <a href="/contacto/">Contacto</a>.
+        página de <a href={withBase('/contacto/')}>Contacto</a>.
       </p>
     </div>
   </section>

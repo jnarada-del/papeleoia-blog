@@ -1,35 +1,44 @@
 ---
-import { CATEGORIES } from '../lib/posts';
+import { CATEGORIES, withBase } from '../lib/posts';
 
 const currentPath = Astro.url.pathname;
+const isActive = (path: string) => currentPath.startsWith(path);
 ---
 
-<header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur">
-  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
+<header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
+  <div
+    class="h-0.5 w-full bg-gradient-to-r from-blue-600 via-sky-500 to-amber-400"
+    aria-hidden="true"
+  ></div>
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
     <a
-      href="/"
-      class="flex items-center gap-2 text-xl font-extrabold tracking-tight text-slate-900"
-      aria-label="PapeleoIA Inicio"
+      href={withBase('/')}
+      class="flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-slate-900"
+      aria-label="PapeleoIA — Inicio"
     >
       <span
-        class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600 text-sm font-bold text-white shadow-sm"
+        class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-sky-500 text-sm font-bold text-white shadow-sm shadow-blue-600/30"
       >
         P
       </span>
-      <span>Papeleo<span class="text-blue-600">IA</span></span>
+      <span class="leading-none">
+        <span>Papeleo<span class="text-blue-600">IA</span></span>
+        <span class="mt-1 block text-[10px] font-semibold tracking-[0.18em] text-slate-400 uppercase">
+          IA · Productividad
+        </span>
+      </span>
     </a>
 
-    <nav class="hidden items-center gap-5 lg:flex" aria-label="Navegación principal">
+    <nav class="hidden items-center gap-6 lg:flex" aria-label="Navegación principal">
       {
         CATEGORIES.map((cat) => {
-          const href = `/categoria/${cat.slug}/`;
-          const isActive = currentPath.startsWith(`/categoria/${cat.slug}`);
+          const href = withBase(`/categoria/${cat.slug}/`);
           return (
             <a
               href={href}
               class:list={[
                 'text-sm font-medium transition-colors',
-                isActive ? 'text-blue-600' : 'text-slate-600 hover:text-slate-900',
+                isActive(href) ? 'text-blue-600' : 'text-slate-600 hover:text-slate-900',
               ]}
             >
               {cat.name}
@@ -39,10 +48,10 @@ const currentPath = Astro.url.pathname;
       }
       <span class="h-4 w-px bg-slate-200" aria-hidden="true"></span>
       <a
-        href="/sobre-nosotros/"
+        href={withBase('/sobre-nosotros/')}
         class:list={[
           'text-sm font-medium transition-colors',
-          currentPath.startsWith('/sobre-nosotros')
+          isActive(withBase('/sobre-nosotros/'))
             ? 'text-blue-600'
             : 'text-slate-600 hover:text-slate-900',
         ]}
@@ -50,8 +59,8 @@ const currentPath = Astro.url.pathname;
         Sobre nosotros
       </a>
       <a
-        href="/contacto/"
-        class="rounded-lg bg-slate-900 px-3.5 py-1.5 text-sm font-medium text-white transition-colors hover:bg-blue-600"
+        href={withBase('/contacto/')}
+        class="rounded-lg bg-slate-900 px-3.5 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-600"
       >
         Contacto
       </a>
@@ -72,28 +81,30 @@ const currentPath = Astro.url.pathname;
   </div>
 
   <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-4 py-4 lg:hidden">
-    <div class="flex flex-col gap-3">
-      <p class="text-xs font-semibold tracking-wider text-slate-400 uppercase">Categorías</p>
+    <div class="flex flex-col gap-1">
+      <p class="px-2 pb-1 text-[11px] font-semibold tracking-wider text-slate-400 uppercase">
+        Categorías
+      </p>
       {
         CATEGORIES.map((cat) => (
           <a
-            href={`/categoria/${cat.slug}/`}
-            class="rounded-md px-2 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-100"
+            href={withBase(`/categoria/${cat.slug}/`)}
+            class="rounded-md px-2 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100"
           >
             {cat.name}
           </a>
         ))
       }
-      <hr class="my-1 border-slate-200" />
+      <hr class="my-2 border-slate-200" />
       <a
-        href="/sobre-nosotros/"
-        class="rounded-md px-2 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-100"
+        href={withBase('/sobre-nosotros/')}
+        class="rounded-md px-2 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100"
       >
         Sobre nosotros
       </a>
       <a
-        href="/contacto/"
-        class="rounded-md px-2 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-100"
+        href={withBase('/contacto/')}
+        class="rounded-md px-2 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100"
       >
         Contacto
       </a>

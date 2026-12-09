@@ -1,9 +1,21 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
-import { CATEGORIES, SITE_CONFIG, getPublishedPosts } from '../lib/posts';
+import FeaturedCard from '../components/FeaturedCard.astro';
+import {
+  CATEGORIES,
+  SITE_CONFIG,
+  absoluteUrl,
+  countByCategory,
+  getPublishedPosts,
+  withBase,
+} from '../lib/posts';
 
 const posts = await getPublishedPosts();
+const [featured, ...rest] = posts;
+const latest = rest.length > 0 ? rest : posts.slice(1);
+const counts = countByCategory(posts);
+const lastUpdate = posts[0]?.data.pubDate;
 
 const websiteJsonLd = {
   '@context': 'https://schema.org',
@@ -12,40 +24,150 @@ const websiteJsonLd = {
   url: SITE_CONFIG.url,
   description: SITE_CONFIG.description,
   inLanguage: 'es',
+  publisher: {
+    '@type': 'Organization',
+    name: SITE_CONFIG.author.name,
+    url: SITE_CONFIG.url,
+  },
+};
+
+const listJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: `Últimas guías de ${SITE_CONFIG.name}`,
+  itemListElement: posts.map((post, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    url: absoluteUrl(`/posts/${post.id}/`),
+    name: post.data.title,
+  })),
 };
 ---
 
-<BaseLayout jsonLd={websiteJsonLd}>
-  <!-- Hero editorial -->
-  <section class="border-b border-slate-200 bg-white">
-    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-      <div class="max-w-3xl">
-        <span
-          class="inline-flex items-center rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold tracking-wide text-blue-700 uppercase"
-        >
-          IA · Productividad · Automatización
-        </span>
-        <h1 class="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">
-          Menos papeleo, más trabajo que importa.
-        </h1>
-        <p class="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
-          Guías paso a paso en español sobre inteligencia artificial, ingeniería de prompts,
-          Excel, Notion y automatización práctica para profesionales y equipos.
-        </p>
-      </div>
+<BaseLayout jsonLd={[websiteJsonLd, listJsonLd]} image={featured?.data.heroImage}>
 
-      <!-- Pilares editoriales -->
-      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+  <!-- Hero editorial -->
+  <section class="relative overflow-hidden border-b border-slate-200 bg-white">
+    <div
+      class="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_70%_at_15%_0%,rgba(37,99,235,0.10),transparent_60%),radial-gradient(45%_60%_at_90%_10%,rgba(251,191,36,0.12),transparent_65%)]"
+      aria-hidden="true"
+    >
+    </div>
+    <div
+      class="pointer-events-none absolute inset-0 opacity-[0.35] [background-image:linear-gradient(to_right,rgba(148,163,184,0.18)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.18)_1px,transparent_1px)] [background-size:56px_56px] [mask-image:radial-gradient(70%_60%_at_50%_0%,black,transparent)]"
+      aria-hidden="true"
+    >
+    </div>
+
+    <div class="relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-18">
+      <div class="grid items-center gap-10 lg:grid-cols-[1.02fr_0.98fr] lg:gap-14">
+        <div>
+          <span
+            class="inline-flex items-center gap-2 rounded-full border border-blue-200/70 bg-blue-50/80 px-3 py-1 text-[11px] font-bold tracking-[0.14em] text-blue-700 uppercase"
+          >
+            <span class="inline-block h-1.5 w-1.5 rounded-full bg-blue-600"></span>
+            Revista práctica · Español
+          </span>
+
+          <h1
+            class="font-display mt-5 text-4xl leading-[1.08] font-semibold tracking-tight text-slate-900 sm:text-[54px]"
+          >
+            Menos papeleo,<br class="hidden sm:block" />
+            más trabajo que importa.
+          </h1>
+
+          <p class="mt-5 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            Guías paso a paso sobre inteligencia artificial, prompts, Excel, Notion y automatización
+            para profesionales y equipos que quieren recuperar horas cada semana.
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a
+              href="#ultimas-guias"
+              class="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-blue-600"
+            >
+              Ver las guías
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M6 13l6 6 6-6" />
+              </svg>
+            </a>
+            <a
+              href={withBase('/sobre-nosotros/')}
+              class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition-colors hover:border-slate-400 hover:bg-slate-50"
+            >
+              Cómo trabajamos
+            </a>
+          </div>
+
+          <dl class="mt-10 flex flex-wrap gap-x-8 gap-y-4 border-t border-slate-200 pt-6 text-sm">
+            <div>
+              <dt class="text-[11px] font-semibold tracking-wider text-slate-400 uppercase">
+                Guías publicadas
+              </dt>
+              <dd class="mt-1 text-xl font-bold text-slate-900">{posts.length}</dd>
+            </div>
+            <div>
+              <dt class="text-[11px] font-semibold tracking-wider text-slate-400 uppercase">
+                Categorías
+              </dt>
+              <dd class="mt-1 text-xl font-bold text-slate-900">{CATEGORIES.length}</dd>
+            </div>
+            <div>
+              <dt class="text-[11px] font-semibold tracking-wider text-slate-400 uppercase">
+                Última actualización
+              </dt>
+              <dd class="mt-1 text-xl font-bold text-slate-900">
+                {
+                  lastUpdate
+                    ? new Intl.DateTimeFormat('es-ES', {
+                        day: 'numeric',
+                        month: 'short',
+                        year: 'numeric',
+                      }).format(lastUpdate)
+                    : '—'
+                }
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="relative">
+          <div
+            class="pointer-events-none absolute -inset-4 rounded-[40px] bg-gradient-to-tr from-blue-500/15 via-transparent to-amber-300/20 blur-2xl"
+            aria-hidden="true"
+          >
+          </div>
+          {featured && <FeaturedCard post={featured} />}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pilares editoriales -->
+  <section class="border-b border-slate-200 bg-slate-50/70">
+    <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {
           CATEGORIES.map((cat) => (
             <a
-              href={`/categoria/${cat.slug}/`}
-              class="group rounded-xl border border-slate-200 bg-slate-50/70 p-4 transition-all hover:border-blue-300 hover:bg-white hover:shadow-xs"
+              href={withBase(`/categoria/${cat.slug}/`)}
+              class="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 transition-all hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-md"
             >
-              <h2 class="text-sm font-bold text-slate-900 group-hover:text-blue-600">
-                {cat.name} →
-              </h2>
-              <p class="mt-1.5 text-xs leading-relaxed text-slate-600">{cat.description}</p>
+              <div class="flex items-start justify-between gap-3">
+                <h2 class="text-sm font-bold text-slate-900 group-hover:text-blue-700">
+                  {cat.name}
+                </h2>
+                <span class="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-500 group-hover:bg-blue-50 group-hover:text-blue-700">
+                  {counts[cat.slug] ?? 0}
+                </span>
+              </div>
+              <p class="mt-2 text-xs leading-relaxed text-slate-600">{cat.description}</p>
+              <span class="mt-4 inline-flex items-center gap-1 text-[11px] font-bold tracking-wide text-blue-600 uppercase">
+                Explorar
+                <svg class="h-3 w-3 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </span>
             </a>
           ))
         }
@@ -54,19 +176,32 @@ const websiteJsonLd = {
   </section>
 
   <!-- Listado de artículos -->
-  <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-    <div class="mb-8 flex items-baseline justify-between">
-      <h2 class="text-2xl font-bold tracking-tight text-slate-900">Últimos artículos</h2>
-      <span class="text-sm text-slate-500">
+  <section id="ultimas-guias" class="mx-auto max-w-6xl scroll-mt-24 px-4 py-14 sm:px-6">
+    <div class="mb-8 flex flex-wrap items-end justify-between gap-3 border-b border-slate-200 pb-5">
+      <div>
+        <p class="text-[11px] font-bold tracking-[0.16em] text-blue-600 uppercase">Lo más reciente</p>
+        <h2 class="font-display mt-1 text-3xl font-semibold tracking-tight text-slate-900">
+          Últimas guías
+        </h2>
+        <p class="mt-1.5 text-sm text-slate-600">
+          Cada guía se puede aplicar en menos de quince minutos.
+        </p>
+      </div>
+      <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-600">
         {posts.length} {posts.length === 1 ? 'publicación' : 'publicaciones'}
       </span>
     </div>
 
     {
-      posts.length > 0 ? (
-        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {posts.map((post) => (
-            <PostCard post={post} />
+      latest.length > 0 ? (
+        <div
+          class:list={[
+            'grid gap-6',
+            latest.length > 2 ? 'sm:grid-cols-2 lg:grid-cols-3' : 'sm:grid-cols-2',
+          ]}
+        >
+          {latest.map((post, index) => (
+            <PostCard post={post} highlighted={index === 0} />
           ))}
         </div>
       ) : (
@@ -77,5 +212,58 @@ const websiteJsonLd = {
         </div>
       )
     }
+  </section>
+
+  <!-- Criterio editorial -->
+  <section class="border-y border-slate-800 bg-slate-900">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <div class="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+        <div>
+          <p class="text-[11px] font-bold tracking-[0.16em] text-sky-400 uppercase">
+            Criterio editorial
+          </p>
+          <h2 class="font-display mt-2 text-3xl font-semibold tracking-tight text-white">
+            Probamos antes de recomendar
+          </h2>
+          <p class="mt-3 max-w-md text-sm leading-relaxed text-slate-300">
+            Cada fórmula, flujo y prompt de esta casa se prueba en Excel, Notion o el asistente que
+            corresponda antes de publicarse. Si algo no funciona en un equipo normal, no entra.
+          </p>
+          <a
+            href={withBase('/sobre-nosotros/')}
+            class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-sky-400 hover:text-sky-300"
+          >
+            Nuestra misión editorial
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-3">
+          <div class="rounded-2xl border border-slate-800 bg-slate-800/60 p-5">
+            <span class="text-xs font-bold text-sky-400">01</span>
+            <h3 class="mt-2 text-sm font-bold text-white">Casos reales</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-400">
+              Oficina, autónomos y equipos pequeños. Nada de demos de laboratorio.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-800/60 p-5">
+            <span class="text-xs font-bold text-amber-300">02</span>
+            <h3 class="mt-2 text-sm font-bold text-white">Pasos concretos</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-400">
+              Menús, atajos y fórmulas tal como se ven en la interfaz en español.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-800/60 p-5">
+            <span class="text-xs font-bold text-emerald-400">03</span>
+            <h3 class="mt-2 text-sm font-bold text-white">Sin humo</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-400">
+              Incluimos los límites y las trampas de cada método, no solo las ventajas.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
   </section>
 </BaseLayout>

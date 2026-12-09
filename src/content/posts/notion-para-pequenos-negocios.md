@@ -8,6 +8,7 @@ tags:
   - pequenos-negocios
   - productividad
   - automatizacion
+heroImage: "/images/hero-notion-negocios.jpg"
 draft: false
 ---
 
@@ -40,6 +41,8 @@ Estas tres respuestas valen más que cualquier plantilla. Escríbelas en una not
 La tercera decisión es la que casi nadie toma y la que genera problemas después. Si guardas datos sensibles de clientes en una herramienta que compartes con freelancers o proveedores, estás creando un riesgo que no necesitas.
 
 ## Las tres bases mínimas
+
+![Tres bases conectadas —clientes, proyectos y tareas— bastan para ordenar un negocio pequeño.](/images/post-notion-sistema-minimo.jpg)
 
 Con tres bases conectadas se resuelve la mayor parte de la gestión de un negocio pequeño.
 
@@ -110,6 +113,8 @@ La última es la más rentable y la que nadie crea. En un negocio de servicios, 
 Si una vista deja de usarse un mes, archívala. No la dejes en la barra lateral: cada elemento que no usas hace que el sistema se vea más pesado de lo que es.
 
 ## La rutina semanal de 15 minutos
+
+![Quince minutos fijos a la semana mantienen el sistema vivo; el resto es mantenimiento.](/images/post-notion-rutina-semanal.jpg)
 
 El sistema no se mantiene solo. Se mantiene con quince minutos fijos, preferiblemente el mismo día y a la misma hora.
 

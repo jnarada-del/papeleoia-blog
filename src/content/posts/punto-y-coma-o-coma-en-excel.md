@@ -8,6 +8,7 @@ tags:
   - formulas
   - errores
   - prompts
+heroImage: "/images/hero-punto-coma.jpg"
 draft: false
 ---
 
@@ -31,6 +32,8 @@ De ahí salen las dos variantes que te vas a encontrar en todos los tutoriales:
 Dos advertencias antes de seguir. Primera: esto es *lo habitual*, no una ley. Hay equipos configurados a mano con otra combinación, sobre todo si la computadora se compró en otro país o si alguien cambió la configuración regional. Segunda: los nombres de las funciones también cambian con el idioma de la interfaz (`IF` → `SI`), y ese es un error distinto que veremos más abajo.
 
 ## Cómo saber en 10 segundos qué separador usa tu Excel
+
+![Con una prueba de diez segundos (la ayuda de la función o el decimal) sabes qué separador espera tu Excel.](/images/post-puntocoma-detectar.jpg)
 
 No hace falta abrir el panel de control. Haz una de estas tres pruebas y ya lo sabes.
 
@@ -79,6 +82,8 @@ Si la fórmula tiene texto, cifras con decimales o varias funciones anidadas, es
 Hay una segunda vía, para quien prefiera no tocar la fórmula: desmarcar **"Usar separadores del sistema"** en `Archivo → Opciones → Avanzadas` y escribir como separador de listas el mismo carácter que usa la fórmula pegada. Funciona, pero cambia también el delimitador con el que Excel abre y guarda archivos CSV. Si compartes archivos con otras personas, vas a crear el problema al revés. Mi recomendación: no lo cambies de forma permanente; úsalo solo para una prueba puntual.
 
 ## Cómo pedirle la fórmula a ChatGPT (o a Gemini, Claude o Copilot)
+
+![Si le das a la IA el programa, el idioma y el separador, la fórmula llega lista para pegar.](/images/post-puntocoma-pedir-ia.jpg)
 
 El error más común al usar IA para Excel es pedir "dame una fórmula para sumar ventas". Sin saber cómo está armada tu hoja, el modelo adivina: inventa columnas, asume una configuración regional y devuelve nombres de función en inglés. El resultado falla y parece culpa de la IA, cuando el problema estaba en el pedido.
 

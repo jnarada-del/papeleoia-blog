@@ -8,15 +8,46 @@ export interface CategoryInfo {
   description: string;
 }
 
+/**
+ * Base publicada por Astro ('/' en papeleoia.com, '/papeleoia-blog/' en GitHub Pages).
+ * BASE_PATH se guarda sin barra final para poder concatenar rutas internas.
+ */
+const RAW_BASE = (import.meta.env.BASE_URL ?? '/') as string;
+export const BASE_PATH = RAW_BASE.replace(/\/+$/, '');
+
+/** Prefija una ruta interna con la base del sitio: '/posts/x/' -> '/papeleoia-blog/posts/x/'. */
+export function withBase(path = '/'): string {
+  const normalized = path.startsWith('/') ? path : `/${path}`;
+  return `${BASE_PATH}${normalized}`;
+}
+
+const RAW_SITE = ((import.meta.env.SITE as string | undefined) ?? 'https://papeleoia.com').replace(
+  /\/+$/,
+  ''
+);
+
+/** URL absoluta del sitio desplegado (site + base), sin barra final. */
+export const SITE_URL = `${RAW_SITE}${BASE_PATH}`;
+
+/** URL absoluta de una ruta interna, para canonical, Open Graph y JSON-LD. */
+export function absoluteUrl(path = '/'): string {
+  return `${SITE_URL}${path.startsWith('/') ? path : `/${path}`}`;
+}
+
 export const SITE_CONFIG = {
   name: 'PapeleoIA',
-  url: 'https://papeleoia.com',
+  url: SITE_URL,
   title: 'PapeleoIA — Inteligencia Artificial, Productividad y Automatización',
   description:
     'Guías prácticas, prompts, flujos de automatización y herramientas de inteligencia artificial para trabajar mejor y ahorrar tiempo cada día.',
   email: 'contacto@papeleoia.com',
   locale: 'es_ES',
   lang: 'es',
+  author: {
+    name: 'PapeleoIA Editorial',
+    role: 'Equipo editorial',
+    bio: 'Probamos fórmulas, flujos y prompts antes de publicarlos. Si una guía no se puede aplicar en 15 minutos, no sale.',
+  },
 } as const;
 
 export const CATEGORIES: CategoryInfo[] = [
@@ -84,11 +115,22 @@ export function getRelatedPosts(
   allPosts: PostEntry[],
   limit = 3
 ): PostEntry[] {
-  return allPosts
-    .filter(
-      (post) =>
-        post.id !== currentPost.id &&
-        post.data.category.toLowerCase() === currentPost.data.category.toLowerCase()
-    )
-    .slice(0, limit);
+  const sameCategory = allPosts.filter(
+    (post) =>
+      post.id !== currentPost.id &&
+      post.data.category.toLowerCase() === currentPost.data.category.toLowerCase()
+  );
+  const others = allPosts.filter(
+    (post) => post.id !== currentPost.id && !sameCategory.some((p) => p.id === post.id)
+  );
+  return [...sameCategory, ...others].slice(0, limit);
+}
+
+/** Número de publicaciones por categoría, para las páginas de categoría y el inicio. */
+export function countByCategory(posts: PostEntry[]): Record<string, number> {
+  return posts.reduce<Record<string, number>>((acc, post) => {
+    const slug = slugifyCategory(post.data.category);
+    acc[slug] = (acc[slug] ?? 0) + 1;
+    return acc;
+  }, {});
 }

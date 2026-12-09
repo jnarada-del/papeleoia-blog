@@ -8,6 +8,7 @@ tags:
   - chatgpt
   - google-sheets
   - productividad
+heroImage: "/images/hero-pegar-tabla-chatgpt.jpg"
 draft: false
 ---
 
@@ -18,6 +19,8 @@ No es un error de Excel ni del modelo. Es un choque de formatos: lo que estás c
 Tienes tres caminos: pedir el formato correcto desde el principio (el más rápido), reparar lo que ya pegaste, o pasar por Google Sheets. Los tres caben en menos de dos minutos.
 
 ## Por qué todo cae en la columna A
+
+![Todo el texto pegado en una sola columna: Excel solo reparte en celdas cuando encuentra tabulaciones.](/images/post-tabla-columna-a.jpg)
 
 Cuando ves una tabla en el chat, lo que hay detrás es esto:
 
@@ -75,6 +78,8 @@ Si la tabla ya está en la columna A con sus barras, no hace falta volver a copi
 - **Si tu Excel es Microsoft 365 o 2024**, puedes evitar el asistente con `=ESPACIOS(DIVIDIRTEXTO(A1;"|"))` en una celda al lado y arrastrando hacia abajo (en inglés, la función se llama `TEXTSPLIT`). No existe en Excel 2019 ni en versiones anteriores.
 
 ## Método 3: pasa por Google Sheets
+
+![Google Sheets como puente: se pega una vez y se divide la tabla en columnas.](/images/post-tabla-google-sheets.jpg)
 
 Google Sheets tiene dos ventajas: pega mejor desde el navegador y trae `SPLIT`.
 

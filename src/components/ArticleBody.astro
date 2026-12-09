@@ -1,27 +1,76 @@
 ---
-const html = await Astro.slots.render('default');
-const midAdHtml = '<div class="adsense-slot my-8" data-ad-position="middle"><!-- ADSENSE_SLOT --></div>';
+import { BASE_PATH } from '../lib/posts';
 
-const closingTag = '</p>';
-const indices: number[] = [];
-let searchIndex = 0;
+const rawHtml = await Astro.slots.render('default');
 
+// 1) Prefija las imágenes de /public/images con la base del despliegue.
+let html = BASE_PATH
+  ? rawHtml.replaceAll('src="/images/', `src="${BASE_PATH}/images/`)
+  : rawHtml;
+
+// 2) Convierte cada imagen suelta del Markdown en <figure> con su pie de foto (el texto alt).
+html = html.replace(/<p>\s*(<img\b[^>]*>)\s*<\/p>/g, (_match, img: string) => {
+  const altMatch = img.match(/alt="([^"]*)"/);
+  const caption = altMatch ? altMatch[1] : '';
+  const figure = `<figure class="article-figure">${img}${
+    caption ? `<figcaption>${caption}</figcaption>` : ''
+  }</figure>`;
+  return figure;
+});
+
+// 2b) Envuelve las tablas para que se puedan desplazar en pantallas pequeñas.
+html = html.replaceAll('<table>', '<div class="table-scroll"><table>');
+html = html.replaceAll('</table>', '</table></div>');
+
+// 3) Inserta el bloque de AdSense a mitad del artículo (después de un párrafo completo).
+const midAdHtml =
+  '<div class="adsense-slot my-10" data-ad-position="middle"><!-- ADSENSE_SLOT --></div>';
+const paragraphEnd = '</p>';
+const positions: number[] = [];
+let cursor = 0;
 while (true) {
-  const found = html.indexOf(closingTag, searchIndex);
+  const found = html.indexOf(paragraphEnd, cursor);
   if (found === -1) break;
-  indices.push(found + closingTag.length);
-  searchIndex = found + closingTag.length;
+  positions.push(found + paragraphEnd.length);
+  cursor = found + paragraphEnd.length;
 }
-
 let outputHtml = html;
-if (indices.length >= 2) {
-  const midIndex = indices[Math.floor(indices.length / 2) - 1];
-  outputHtml = html.slice(0, midIndex) + midAdHtml + html.slice(midIndex);
+if (positions.length >= 2) {
+  const midIndex = positions[Math.floor(positions.length / 2) - 1];
+  outputHtml = `${html.slice(0, midIndex)}${midAdHtml}${html.slice(midIndex)}`;
 } else {
-  outputHtml = html + midAdHtml;
+  outputHtml = `${html}${midAdHtml}`;
 }
 ---
 
 <div class="prose-article">
   <Fragment set:html={outputHtml} />
 </div>
+
+<script>
+  // Botón "Copiar" en cada bloque de código (guías prácticas).
+  document.querySelectorAll<HTMLPreElement>('.prose-article pre').forEach((pre) => {
+    const wrapper = document.createElement('div');
+    wrapper.className = 'code-block';
+    pre.parentNode?.insertBefore(wrapper, pre);
+    wrapper.appendChild(pre);
+
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'code-copy';
+    button.textContent = 'Copiar';
+    button.setAttribute('aria-label', 'Copiar bloque de código');
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(pre.innerText);
+        button.textContent = 'Copiado';
+        setTimeout(() => {
+          button.textContent = 'Copiar';
+        }, 1600);
+      } catch {
+        button.textContent = 'No se pudo copiar';
+      }
+    });
+    wrapper.appendChild(button);
+  });
+</script>

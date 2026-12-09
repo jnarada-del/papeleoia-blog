@@ -4,9 +4,12 @@ import PostCard from '../../components/PostCard.astro';
 import {
   CATEGORIES,
   SITE_CONFIG,
+  absoluteUrl,
+  countByCategory,
   getCategoryBySlug,
   getPublishedPosts,
   slugifyCategory,
+  withBase,
 } from '../../lib/posts';
 
 export async function getStaticPaths() {
@@ -28,28 +31,81 @@ const filteredPosts = allPosts.filter(
 );
 
 const categoryInfo = getCategoryBySlug(categorySlug!);
-const categoryName =
-  categoryInfo?.name ?? filteredPosts[0]?.data.category ?? categorySlug;
+const categoryName = categoryInfo?.name ?? filteredPosts[0]?.data.category ?? categorySlug;
 const categoryDescription =
   categoryInfo?.description ??
   `Artículos y guías prácticas sobre ${categoryName} en ${SITE_CONFIG.name}.`;
+const counts = countByCategory(allPosts);
+
+const listJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: `${categoryName} | ${SITE_CONFIG.name}`,
+  description: categoryDescription,
+  inLanguage: 'es',
+  url: absoluteUrl(`/categoria/${categorySlug}/`),
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: filteredPosts.map((post, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      url: absoluteUrl(`/posts/${post.id}/`),
+      name: post.data.title,
+    })),
+  },
+};
 ---
 
 <BaseLayout
   title={`${categoryName} | ${SITE_CONFIG.name}`}
   description={categoryDescription}
+  image={filteredPosts[0]?.data.heroImage}
+  jsonLd={listJsonLd}
 >
-  <section class="border-b border-slate-200 bg-white">
-    <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-12">
-      <nav aria-label="Migas de pan" class="text-xs text-slate-500">
-        <a href="/" class="hover:text-blue-600">Inicio</a>
-        <span class="mx-1.5">/</span>
+  <section class="relative overflow-hidden border-b border-slate-200 bg-white">
+    <div
+      class="pointer-events-none absolute inset-0 bg-[radial-gradient(55%_70%_at_10%_0%,rgba(37,99,235,0.10),transparent_60%)]"
+      aria-hidden="true"
+    >
+    </div>
+    <div class="relative mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+      <nav aria-label="Migas de pan" class="flex items-center gap-1.5 text-xs text-slate-500">
+        <a href={withBase('/')} class="hover:text-blue-600">Inicio</a>
+        <span aria-hidden="true">/</span>
         <span class="font-medium text-slate-800">{categoryName}</span>
       </nav>
-      <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+
+      <div class="mt-4 flex flex-wrap items-center gap-2">
+        <span class="rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold tracking-wider text-blue-700 uppercase">
+          Categoría
+        </span>
+        <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-semibold text-slate-600">
+          {filteredPosts.length} {filteredPosts.length === 1 ? 'guía' : 'guías'}
+        </span>
+      </div>
+
+      <h1 class="font-display mt-3 text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">
         {categoryName}
       </h1>
-      <p class="mt-3 max-w-2xl text-base text-slate-600">{categoryDescription}</p>
+      <p class="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">{categoryDescription}</p>
+
+      <div class="mt-8 flex flex-wrap gap-2 border-t border-slate-200 pt-6">
+        {
+          CATEGORIES.map((cat) => (
+            <a
+              href={withBase(`/categoria/${cat.slug}/`)}
+              class:list={[
+                'rounded-full px-3 py-1.5 text-xs font-semibold transition-colors',
+                cat.slug === categorySlug
+                  ? 'bg-slate-900 text-white'
+                  : 'border border-slate-200 bg-white text-slate-700 hover:border-blue-300 hover:text-blue-700',
+              ]}
+            >
+              {cat.name} · {counts[cat.slug] ?? 0}
+            </a>
+          ))
+        }
+      </div>
     </div>
   </section>
 
@@ -57,17 +113,15 @@ const categoryDescription =
     {
       filteredPosts.length > 0 ? (
         <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {filteredPosts.map((post) => (
-            <PostCard post={post} />
+          {filteredPosts.map((post, index) => (
+            <PostCard post={post} highlighted={index === 0} />
           ))}
         </div>
       ) : (
         <div class="rounded-2xl border border-dashed border-slate-300 bg-white p-12 text-center">
-          <p class="text-slate-600">
-            Todavía no hay artículos publicados en esta categoría.
-          </p>
+          <p class="text-slate-600">Todavía no hay artículos publicados en esta categoría.</p>
           <a
-            href="/"
+            href={withBase('/')}
             class="mt-4 inline-block text-sm font-semibold text-blue-600 hover:underline"
           >
             ← Volver al inicio

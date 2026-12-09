@@ -7,11 +7,13 @@ import TableOfContents from '../../components/TableOfContents.astro';
 import PostCard from '../../components/PostCard.astro';
 import {
   SITE_CONFIG,
+  absoluteUrl,
   formatDateEs,
   getPublishedPosts,
   getReadingTime,
   getRelatedPosts,
   slugifyCategory,
+  withBase,
 } from '../../lib/posts';
 
 export async function getStaticPaths() {
@@ -28,7 +30,8 @@ const allPosts = await getPublishedPosts();
 const relatedPosts = getRelatedPosts(post, allPosts, 3);
 const readingTime = getReadingTime(post.body);
 const categorySlug = slugifyCategory(post.data.category);
-const canonicalUrl = new URL(`/posts/${post.id}/`, SITE_CONFIG.url).toString();
+const canonicalUrl = absoluteUrl(`/posts/${post.id}/`);
+const heroImageUrl = post.data.heroImage ? absoluteUrl(post.data.heroImage) : undefined;
 
 const articleJsonLd = {
   '@context': 'https://schema.org',
@@ -44,19 +47,32 @@ const articleJsonLd = {
   },
   author: {
     '@type': 'Organization',
-    name: SITE_CONFIG.name,
+    name: SITE_CONFIG.author.name,
     url: SITE_CONFIG.url,
   },
   publisher: {
     '@type': 'Organization',
-    name: SITE_CONFIG.name,
+    name: SITE_CONFIG.author.name,
     url: SITE_CONFIG.url,
   },
   articleSection: post.data.category,
   keywords: post.data.tags.join(', '),
-  ...(post.data.heroImage
-    ? { image: new URL(post.data.heroImage, SITE_CONFIG.url).toString() }
-    : {}),
+  ...(heroImageUrl ? { image: heroImageUrl } : {}),
+};
+
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Inicio', item: absoluteUrl('/') },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: post.data.category,
+      item: absoluteUrl(`/categoria/${categorySlug}/`),
+    },
+    { '@type': 'ListItem', position: 3, name: post.data.title, item: canonicalUrl },
+  ],
 };
 ---
 
@@ -66,57 +82,82 @@ const articleJsonLd = {
   image={post.data.heroImage}
   ogType="article"
   publishedTime={post.data.pubDate.toISOString()}
+  modifiedTime={post.data.pubDate.toISOString()}
   section={post.data.category}
-  jsonLd={articleJsonLd}
+  author={SITE_CONFIG.author.name}
+  jsonLd={[articleJsonLd, breadcrumbJsonLd]}
 >
-  <article class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-12">
+  <!-- Barra de progreso de lectura -->
+  <div class="fixed inset-x-0 top-0 z-50 h-[3px] bg-transparent" aria-hidden="true">
+    <div id="reading-progress" class="h-full w-0 bg-gradient-to-r from-blue-600 via-sky-500 to-amber-400"></div>
+  </div>
+
+  <article class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
     <!-- Cabecera del artículo -->
     <header class="mx-auto max-w-3xl">
-      <nav aria-label="Migas de pan" class="text-xs text-slate-500">
-        <a href="/" class="hover:text-blue-600">Inicio</a>
-        <span class="mx-1.5">/</span>
-        <a href={`/categoria/${categorySlug}/`} class="hover:text-blue-600">
+      <nav aria-label="Migas de pan" class="flex items-center gap-1.5 text-xs text-slate-500">
+        <a href={withBase('/')} class="hover:text-blue-600">Inicio</a>
+        <span aria-hidden="true">/</span>
+        <a href={withBase(`/categoria/${categorySlug}/`)} class="hover:text-blue-600">
           {post.data.category}
         </a>
       </nav>
 
-      <div class="mt-4 flex flex-wrap items-center gap-3 text-xs text-slate-500">
+      <div class="mt-5 flex flex-wrap items-center gap-2.5 text-xs">
         <a
-          href={`/categoria/${categorySlug}/`}
-          class="rounded-full bg-blue-50 px-3 py-1 font-semibold text-blue-700 hover:bg-blue-100"
+          href={withBase(`/categoria/${categorySlug}/`)}
+          class="rounded-full bg-blue-50 px-3 py-1 font-bold tracking-wide text-blue-700 uppercase hover:bg-blue-100"
         >
           {post.data.category}
         </a>
-        <time datetime={post.data.pubDate.toISOString()}>
-          {formatDateEs(post.data.pubDate)}
-        </time>
-        <span aria-hidden="true">·</span>
-        <span>{readingTime} min de lectura</span>
+        <span class="rounded-full border border-slate-200 bg-white px-3 py-1 font-semibold text-slate-600">
+          {readingTime} min de lectura
+        </span>
+        <span class="text-slate-500">
+          Actualizado el <time datetime={post.data.pubDate.toISOString()}>{formatDateEs(post.data.pubDate)}</time>
+        </span>
       </div>
 
-      <h1 class="mt-4 text-3xl leading-tight font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+      <h1
+        class="font-display mt-4 text-[34px] leading-[1.12] font-semibold tracking-tight text-slate-900 sm:text-[46px]"
+      >
         {post.data.title}
       </h1>
 
-      <p class="mt-4 text-lg leading-relaxed text-slate-600">
-        {post.data.description}
-      </p>
+      <p class="mt-4 text-lg leading-relaxed text-slate-600">{post.data.description}</p>
 
-      {
-        post.data.heroImage && (
-          <div class="mt-8 overflow-hidden rounded-2xl border border-slate-200 bg-slate-100">
+      <div class="mt-6 flex items-center gap-3 border-y border-slate-200 py-3">
+        <span
+          class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-slate-800 to-slate-600 text-xs font-bold text-white"
+          aria-hidden="true"
+        >
+          PI
+        </span>
+        <div class="leading-tight">
+          <p class="text-sm font-semibold text-slate-900">{SITE_CONFIG.author.name}</p>
+          <p class="text-xs text-slate-500">{SITE_CONFIG.author.role} · Contenido probado antes de publicar</p>
+        </div>
+      </div>
+    </header>
+
+    {
+      post.data.heroImage && (
+        <figure class="mx-auto mt-8 max-w-4xl">
+          <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
             <img
-              src={post.data.heroImage}
+              src={withBase(post.data.heroImage)}
               alt={post.data.title}
+              width="1672"
+              height="941"
               class="h-auto w-full object-cover"
             />
           </div>
-        )
-      }
-    </header>
+        </figure>
+      )
+    }
 
     <!-- Cuerpo + TOC lateral -->
-    <div class="mx-auto mt-10 grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,1fr)_280px]">
+    <div class="mx-auto mt-12 grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,1fr)_290px]">
       <div class="mx-auto w-full max-w-3xl">
         <!-- TOC móvil -->
         <div class="mb-8 lg:hidden">
@@ -137,9 +178,9 @@ const articleJsonLd = {
         <!-- Etiquetas -->
         {
           post.data.tags.length > 0 && (
-            <div class="mt-8 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-6">
-              <span class="text-xs font-semibold tracking-wider text-slate-500 uppercase">
-                Etiquetas:
+            <div class="mt-10 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-6">
+              <span class="text-[11px] font-bold tracking-wider text-slate-500 uppercase">
+                Etiquetas
               </span>
               {post.data.tags.map((tag) => (
                 <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700">
@@ -149,24 +190,78 @@ const articleJsonLd = {
             </div>
           )
         }
+
+        <!-- Ficha del autor -->
+        <section class="mt-10 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+          <div class="flex items-start gap-4">
+            <span
+              class="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-sky-500 text-sm font-bold text-white"
+              aria-hidden="true"
+            >
+              PI
+            </span>
+            <div>
+              <p class="text-[11px] font-bold tracking-wider text-slate-400 uppercase">
+                Escrito por
+              </p>
+              <p class="mt-0.5 text-sm font-bold text-slate-900">{SITE_CONFIG.author.name}</p>
+              <p class="mt-1.5 text-sm leading-relaxed text-slate-600">{SITE_CONFIG.author.bio}</p>
+              <a
+                href={withBase('/sobre-nosotros/')}
+                class="mt-2 inline-block text-xs font-semibold text-blue-600 hover:underline"
+              >
+                Criterio editorial →
+              </a>
+            </div>
+          </div>
+        </section>
       </div>
 
       <!-- TOC escritorio -->
       <aside class="hidden lg:block">
-        <div class="sticky top-24">
+        <div class="sticky top-24 space-y-4">
           <TableOfContents headings={headings} />
+
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+            <p class="text-[11px] font-bold tracking-wider text-slate-500 uppercase">
+              Publicado por
+            </p>
+            <div class="mt-3 flex items-center gap-2.5">
+              <span
+                class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-slate-800 to-slate-600 text-[11px] font-bold text-white"
+                aria-hidden="true"
+              >
+                PI
+              </span>
+              <div class="leading-tight">
+                <p class="text-xs font-semibold text-slate-900">{SITE_CONFIG.author.name}</p>
+                <p class="text-[11px] text-slate-500">{formatDateEs(post.data.pubDate)}</p>
+              </div>
+            </div>
+            <a
+              href={withBase(`/categoria/${categorySlug}/`)}
+              class="mt-4 block rounded-lg bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-blue-50 hover:text-blue-700"
+            >
+              Más sobre {post.data.category} →
+            </a>
+          </div>
         </div>
       </aside>
     </div>
 
-    <!-- Artículos relacionados (hasta 3 de la misma categoría) -->
+    <!-- Artículos relacionados -->
     {
       relatedPosts.length > 0 && (
         <section class="mx-auto mt-16 max-w-6xl border-t border-slate-200 pt-12">
-          <h2 class="text-2xl font-bold tracking-tight text-slate-900">
-            Artículos relacionados en {post.data.category}
-          </h2>
-          <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="mb-6 flex flex-wrap items-end justify-between gap-2">
+            <h2 class="font-display text-2xl font-semibold tracking-tight text-slate-900">
+              Sigue leyendo
+            </h2>
+            <a href={withBase('/')} class="text-xs font-semibold text-blue-600 hover:underline">
+              Ver todas las guías →
+            </a>
+          </div>
+          <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {relatedPosts.map((related) => (
               <PostCard post={related} />
             ))}
@@ -175,4 +270,21 @@ const articleJsonLd = {
       )
     }
   </article>
+
+  <script>
+    const bar = document.getElementById('reading-progress');
+    if (bar) {
+      const article = document.querySelector('article');
+      const update = () => {
+        if (!article) return;
+        const rect = article.getBoundingClientRect();
+        const total = rect.height - window.innerHeight;
+        const scrolled = Math.min(Math.max(-rect.top, 0), Math.max(total, 1));
+        bar.style.width = `${total > 0 ? (scrolled / total) * 100 : 0}%`;
+      };
+      update();
+      document.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update);
+    }
+  </script>
 </BaseLayout>

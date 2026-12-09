@@ -1,0 +1,73 @@
+---
+import {
+  SITE_CONFIG,
+  formatDateEs,
+  getReadingTime,
+  withBase,
+  type PostEntry,
+} from '../lib/posts';
+
+interface Props {
+  post: PostEntry;
+}
+
+const { post } = Astro.props;
+const { title, description, pubDate, category, heroImage } = post.data;
+const readingTime = getReadingTime(post.body);
+const href = withBase(`/posts/${post.id}/`);
+---
+
+<a
+  href={href}
+  class="group relative block overflow-hidden rounded-3xl border border-slate-200 bg-slate-900 shadow-xl shadow-slate-900/10"
+>
+  {
+    heroImage ? (
+      <img
+        src={withBase(heroImage)}
+        alt={title}
+        class="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04] sm:aspect-[16/11]"
+        loading="eager"
+        decoding="async"
+      />
+    ) : (
+      <div class="aspect-[4/3] w-full bg-gradient-to-br from-blue-600 to-sky-400 sm:aspect-[16/11]" />
+    )
+  }
+
+  <div
+    class="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/25 to-transparent"
+    aria-hidden="true"
+  >
+  </div>
+
+  <div class="absolute inset-x-0 bottom-0 p-5 sm:p-6">
+    <span
+      class="inline-flex items-center rounded-full bg-white/95 px-2.5 py-1 text-[11px] font-bold tracking-wide text-blue-700 uppercase"
+    >
+      Destacado · {category}
+    </span>
+    <h2
+      class="font-display mt-3 text-xl leading-tight font-semibold text-white transition-colors sm:text-[26px]"
+    >
+      {title}
+    </h2>
+    <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-slate-200">{description}</p>
+    <div class="mt-4 flex items-center gap-2 text-[11px] font-medium text-slate-300">
+      <span>{SITE_CONFIG.author.name}</span>
+      <span aria-hidden="true">·</span>
+      <time datetime={pubDate.toISOString()}>{formatDateEs(pubDate)}</time>
+      <span aria-hidden="true">·</span>
+      <span>{readingTime} min de lectura</span>
+    </div>
+  </div>
+
+  <span
+    class="absolute top-4 right-4 inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/15 text-white backdrop-blur transition-colors group-hover:bg-blue-600"
+    aria-hidden="true"
+  >
+    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9" />
+    </svg>
+  </span>
+</a>

@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE_CONFIG } from '../lib/posts';
+import { SITE_CONFIG, withBase } from '../lib/posts';
 ---
 
 <BaseLayout
@@ -18,7 +18,7 @@ import { SITE_CONFIG } from '../lib/posts';
       <p>
         Al acceder y navegar por <strong>{SITE_CONFIG.name}</strong> ({SITE_CONFIG.url}),
         aceptas cumplir con los presentes términos y condiciones de uso, así como con nuestra{' '}
-        <a href="/politica-de-privacidad/">Política de privacidad y cookies</a>.
+        <a href={withBase('/politica-de-privacidad/')}>Política de privacidad y cookies</a>.
       </p>
 
       <h2>2. Carácter informativo del contenido</h2>
