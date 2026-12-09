@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import { CATEGORIES, SITE_CONFIG, getPublishedPosts } from '../lib/posts';
+
+const posts = await getPublishedPosts();
+
+const websiteJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE_CONFIG.name,
+  url: SITE_CONFIG.url,
+  description: SITE_CONFIG.description,
+  inLanguage: 'es',
+};
+---
+
+<BaseLayout jsonLd={websiteJsonLd}>
+  <!-- Hero editorial -->
+  <section class="border-b border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+      <div class="max-w-3xl">
+        <span
+          class="inline-flex items-center rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold tracking-wide text-blue-700 uppercase"
+        >
+          IA · Productividad · Automatización
+        </span>
+        <h1 class="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">
+          Menos papeleo, más trabajo que importa.
+        </h1>
+        <p class="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
+          Guías paso a paso en español sobre inteligencia artificial, ingeniería de prompts,
+          Excel, Notion y automatización práctica para profesionales y equipos.
+        </p>
+      </div>
+
+      <!-- Pilares editoriales -->
+      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          CATEGORIES.map((cat) => (
+            <a
+              href={`/categoria/${cat.slug}/`}
+              class="group rounded-xl border border-slate-200 bg-slate-50/70 p-4 transition-all hover:border-blue-300 hover:bg-white hover:shadow-xs"
+            >
+              <h2 class="text-sm font-bold text-slate-900 group-hover:text-blue-600">
+                {cat.name} →
+              </h2>
+              <p class="mt-1.5 text-xs leading-relaxed text-slate-600">{cat.description}</p>
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Listado de artículos -->
+  <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <div class="mb-8 flex items-baseline justify-between">
+      <h2 class="text-2xl font-bold tracking-tight text-slate-900">Últimos artículos</h2>
+      <span class="text-sm text-slate-500">
+        {posts.length} {posts.length === 1 ? 'publicación' : 'publicaciones'}
+      </span>
+    </div>
+
+    {
+      posts.length > 0 ? (
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {posts.map((post) => (
+            <PostCard post={post} />
+          ))}
+        </div>
+      ) : (
+        <div class="rounded-2xl border border-dashed border-slate-300 bg-white p-12 text-center">
+          <p class="text-slate-600">
+            Aún no hay artículos publicados. Vuelve pronto para descubrir nuevas guías.
+          </p>
+        </div>
+      )
+    }
+  </section>
+</BaseLayout>

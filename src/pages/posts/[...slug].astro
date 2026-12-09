@@ -1,0 +1,178 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AdSenseSlot from '../../components/AdSenseSlot.astro';
+import ArticleBody from '../../components/ArticleBody.astro';
+import TableOfContents from '../../components/TableOfContents.astro';
+import PostCard from '../../components/PostCard.astro';
+import {
+  SITE_CONFIG,
+  formatDateEs,
+  getPublishedPosts,
+  getReadingTime,
+  getRelatedPosts,
+  slugifyCategory,
+} from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts();
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content, headings } = await render(post);
+const allPosts = await getPublishedPosts();
+const relatedPosts = getRelatedPosts(post, allPosts, 3);
+const readingTime = getReadingTime(post.body);
+const categorySlug = slugifyCategory(post.data.category);
+const canonicalUrl = new URL(`/posts/${post.id}/`, SITE_CONFIG.url).toString();
+
+const articleJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: post.data.title,
+  description: post.data.description,
+  datePublished: post.data.pubDate.toISOString(),
+  dateModified: post.data.pubDate.toISOString(),
+  inLanguage: 'es',
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': canonicalUrl,
+  },
+  author: {
+    '@type': 'Organization',
+    name: SITE_CONFIG.name,
+    url: SITE_CONFIG.url,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE_CONFIG.name,
+    url: SITE_CONFIG.url,
+  },
+  articleSection: post.data.category,
+  keywords: post.data.tags.join(', '),
+  ...(post.data.heroImage
+    ? { image: new URL(post.data.heroImage, SITE_CONFIG.url).toString() }
+    : {}),
+};
+---
+
+<BaseLayout
+  title={`${post.data.title} | ${SITE_CONFIG.name}`}
+  description={post.data.description}
+  image={post.data.heroImage}
+  ogType="article"
+  publishedTime={post.data.pubDate.toISOString()}
+  section={post.data.category}
+  jsonLd={articleJsonLd}
+>
+  <article class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-12">
+    <!-- Cabecera del artículo -->
+    <header class="mx-auto max-w-3xl">
+      <nav aria-label="Migas de pan" class="text-xs text-slate-500">
+        <a href="/" class="hover:text-blue-600">Inicio</a>
+        <span class="mx-1.5">/</span>
+        <a href={`/categoria/${categorySlug}/`} class="hover:text-blue-600">
+          {post.data.category}
+        </a>
+      </nav>
+
+      <div class="mt-4 flex flex-wrap items-center gap-3 text-xs text-slate-500">
+        <a
+          href={`/categoria/${categorySlug}/`}
+          class="rounded-full bg-blue-50 px-3 py-1 font-semibold text-blue-700 hover:bg-blue-100"
+        >
+          {post.data.category}
+        </a>
+        <time datetime={post.data.pubDate.toISOString()}>
+          {formatDateEs(post.data.pubDate)}
+        </time>
+        <span aria-hidden="true">·</span>
+        <span>{readingTime} min de lectura</span>
+      </div>
+
+      <h1 class="mt-4 text-3xl leading-tight font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+        {post.data.title}
+      </h1>
+
+      <p class="mt-4 text-lg leading-relaxed text-slate-600">
+        {post.data.description}
+      </p>
+
+      {
+        post.data.heroImage && (
+          <div class="mt-8 overflow-hidden rounded-2xl border border-slate-200 bg-slate-100">
+            <img
+              src={post.data.heroImage}
+              alt={post.data.title}
+              class="h-auto w-full object-cover"
+            />
+          </div>
+        )
+      }
+    </header>
+
+    <!-- Cuerpo + TOC lateral -->
+    <div class="mx-auto mt-10 grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,1fr)_280px]">
+      <div class="mx-auto w-full max-w-3xl">
+        <!-- TOC móvil -->
+        <div class="mb-8 lg:hidden">
+          <TableOfContents headings={headings} />
+        </div>
+
+        <!-- Slot AdSense superior -->
+        <AdSenseSlot position="top" />
+
+        <!-- Contenido Markdown con slot AdSense intermedio -->
+        <ArticleBody>
+          <Content />
+        </ArticleBody>
+
+        <!-- Slot AdSense inferior -->
+        <AdSenseSlot position="bottom" />
+
+        <!-- Etiquetas -->
+        {
+          post.data.tags.length > 0 && (
+            <div class="mt-8 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-6">
+              <span class="text-xs font-semibold tracking-wider text-slate-500 uppercase">
+                Etiquetas:
+              </span>
+              {post.data.tags.map((tag) => (
+                <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700">
+                  #{tag}
+                </span>
+              ))}
+            </div>
+          )
+        }
+      </div>
+
+      <!-- TOC escritorio -->
+      <aside class="hidden lg:block">
+        <div class="sticky top-24">
+          <TableOfContents headings={headings} />
+        </div>
+      </aside>
+    </div>
+
+    <!-- Artículos relacionados (hasta 3 de la misma categoría) -->
+    {
+      relatedPosts.length > 0 && (
+        <section class="mx-auto mt-16 max-w-6xl border-t border-slate-200 pt-12">
+          <h2 class="text-2xl font-bold tracking-tight text-slate-900">
+            Artículos relacionados en {post.data.category}
+          </h2>
+          <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {relatedPosts.map((related) => (
+              <PostCard post={related} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+  </article>
+</BaseLayout>

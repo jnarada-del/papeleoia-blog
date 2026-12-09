@@ -1,0 +1,96 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_CONFIG } from '../lib/posts';
+---
+
+<BaseLayout
+  title={`Política de privacidad y cookies | ${SITE_CONFIG.name}`}
+  description="Política de privacidad, uso de cookies y aviso sobre publicidad de Google AdSense en PapeleoIA."
+>
+  <section class="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16">
+    <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+      Política de privacidad, cookies y publicidad
+    </h1>
+    <p class="mt-3 text-sm text-slate-500">Última actualización: diciembre de 2026</p>
+
+    <div class="prose-article mt-8">
+      <h2>1. Información general</h2>
+      <p>
+        En <strong>{SITE_CONFIG.name}</strong> ({SITE_CONFIG.url}) respetamos tu privacidad y
+        nos comprometemos a proteger la información personal de quienes visitan nuestro sitio
+        web. Esta política explica qué datos se recopilan, cómo se utilizan y cuáles son tus
+        derechos.
+      </p>
+
+      <h2>2. Datos recopilados y finalidad</h2>
+      <p>
+        Al navegar por nuestro blog no es necesario registrarse ni proporcionar datos
+        personales. Si te comunicas con nosotros mediante correo electrónico a{' '}
+        <a href={`mailto:${SITE_CONFIG.email}`}>{SITE_CONFIG.email}</a>, utilizaremos tu
+        dirección y el contenido del mensaje únicamente para responder a tu consulta.
+      </p>
+
+      <h2>3. Uso de cookies</h2>
+      <p>
+        Este sitio puede utilizar cookies técnicas esenciales para su funcionamiento, cookies de
+        analítica para comprender qué contenidos resultan más útiles y cookies publicitarias
+        gestionadas por terceros.
+      </p>
+      <p>
+        Puedes configurar o desactivar las cookies en cualquier momento desde las preferencias
+        de tu navegador web.
+      </p>
+
+      <h2>4. Publicidad y Google AdSense</h2>
+      <p>
+        <strong>{SITE_CONFIG.name}</strong> utiliza o puede utilizar{' '}
+        <strong>Google AdSense</strong>, un servicio de publicidad proporcionado por Google
+        LLC. Proveedores externos, incluido Google, utilizan cookies para mostrar anuncios
+        relevantes basados en las visitas anteriores del usuario a este sitio web o a otros
+        sitios en Internet.
+      </p>
+      <ul>
+        <li>
+          El uso de cookies publicitarias por parte de Google permite a Google y a sus socios
+          mostrar anuncios basados en los intereses de los usuarios.
+        </li>
+        <li>
+          Puedes inhabilitar la publicidad personalizada visitando la página de{' '}
+          <a
+            href="https://adssettings.google.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Configuración de anuncios de Google
+          </a>
+          .
+        </li>
+        <li>
+          También puedes gestionar las preferencias de cookies de otros proveedores a través de{' '}
+          <a
+            href="https://www.aboutads.info/choices/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            aboutads.info
+          </a>
+          .
+        </li>
+      </ul>
+
+      <h2>5. Enlaces a sitios externos</h2>
+      <p>
+        Nuestros artículos pueden incluir enlaces a herramientas, documentación oficial o
+        servicios de terceros. No nos responsabilizamos de las prácticas de privacidad ni del
+        contenido de dichos sitios externos.
+      </p>
+
+      <h2>6. Derechos del usuario y contacto</h2>
+      <p>
+        Puedes ejercer tus derechos de acceso, rectificación, supresión u oposición respecto a
+        cualquier dato personal enviando una solicitud a{' '}
+        <a href={`mailto:${SITE_CONFIG.email}`}>{SITE_CONFIG.email}</a>.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

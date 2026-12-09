@@ -1,0 +1,74 @@
+---
+import { CATEGORIES, SITE_CONFIG } from '../lib/posts';
+
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="mt-16 border-t border-slate-200 bg-white">
+  <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <div class="grid gap-10 md:grid-cols-3">
+      <div>
+        <a href="/" class="flex items-center gap-2 text-lg font-extrabold text-slate-900">
+          <span
+            class="inline-flex h-7 w-7 items-center justify-center rounded-md bg-blue-600 text-xs font-bold text-white"
+          >
+            P
+          </span>
+          <span>Papeleo<span class="text-blue-600">IA</span></span>
+        </a>
+        <p class="mt-3 text-sm leading-relaxed text-slate-600">
+          Revista digital práctica sobre inteligencia artificial, automatización de flujos y
+          productividad laboral en español. Menos papeleo, más trabajo de valor.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-sm font-semibold tracking-wider text-slate-900 uppercase">Categorías</h3>
+        <ul class="mt-3 space-y-2 text-sm text-slate-600">
+          {
+            CATEGORIES.map((cat) => (
+              <li>
+                <a href={`/categoria/${cat.slug}/`} class="transition-colors hover:text-blue-600">
+                  {cat.name}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-sm font-semibold tracking-wider text-slate-900 uppercase">Información</h3>
+        <ul class="mt-3 space-y-2 text-sm text-slate-600">
+          <li>
+            <a href="/sobre-nosotros/" class="transition-colors hover:text-blue-600">
+              Sobre nosotros
+            </a>
+          </li>
+          <li>
+            <a href="/contacto/" class="transition-colors hover:text-blue-600">
+              Contacto
+            </a>
+          </li>
+          <li>
+            <a href="/politica-de-privacidad/" class="transition-colors hover:text-blue-600">
+              Política de privacidad y cookies
+            </a>
+          </li>
+          <li>
+            <a href="/terminos/" class="transition-colors hover:text-blue-600">
+              Términos y condiciones
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div
+      class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-slate-200 pt-6 text-xs text-slate-500 sm:flex-row"
+    >
+      <p>© {currentYear} {SITE_CONFIG.name}. Todos los derechos reservados.</p>
+      <p>Contenido práctico de IA y automatización en español.</p>
+    </div>
+  </div>
+</footer>

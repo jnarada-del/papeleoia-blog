@@ -1,0 +1,11 @@
+---
+interface Props {
+  position: 'top' | 'middle' | 'bottom';
+}
+
+const { position } = Astro.props;
+---
+
+<div class="adsense-slot my-6" data-ad-position={position}>
+  <Fragment set:html="<!-- ADSENSE_SLOT -->" />
+</div>

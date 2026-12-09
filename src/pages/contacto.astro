@@ -1,0 +1,89 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_CONFIG } from '../lib/posts';
+---
+
+<BaseLayout
+  title={`Contacto | ${SITE_CONFIG.name}`}
+  description="Ponte en contacto con el equipo de PapeleoIA para consultas editoriales, sugerencias de guías o colaboraciones."
+>
+  <section class="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16">
+    <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+      Contacto
+    </h1>
+    <p class="mt-4 text-lg leading-relaxed text-slate-600">
+      ¿Tienes alguna duda sobre un tutorial, quieres proponer una herramienta para analizar o
+      deseas ponerte en contacto con nuestro equipo editorial? Escríbenos.
+    </p>
+
+    <div class="mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs sm:p-8">
+      <h2 class="text-lg font-bold text-slate-900">Correo electrónico directo</h2>
+      <p class="mt-2 text-sm text-slate-600">
+        Puedes enviarnos un mensaje en cualquier momento a nuestra dirección oficial:
+      </p>
+      <p class="mt-3">
+        <a
+          href={`mailto:${SITE_CONFIG.email}`}
+          class="inline-flex items-center rounded-lg bg-blue-50 px-4 py-2 text-sm font-semibold text-blue-700 hover:bg-blue-100"
+        >
+          {SITE_CONFIG.email}
+        </a>
+      </p>
+
+      <hr class="my-6 border-slate-200" />
+
+      <h2 class="text-lg font-bold text-slate-900">Formulario de consulta</h2>
+      <form
+        class="mt-4 space-y-4"
+        action={`mailto:${SITE_CONFIG.email}`}
+        method="post"
+        enctype="text/plain"
+      >
+        <div>
+          <label for="name" class="block text-sm font-medium text-slate-700">Nombre</label>
+          <input
+            id="name"
+            name="Nombre"
+            type="text"
+            required
+            placeholder="Tu nombre"
+            class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 focus:outline-hidden"
+          />
+        </div>
+
+        <div>
+          <label for="email" class="block text-sm font-medium text-slate-700">
+            Correo electrónico
+          </label>
+          <input
+            id="email"
+            name="Correo"
+            type="email"
+            required
+            placeholder="tu@correo.com"
+            class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 focus:outline-hidden"
+          />
+        </div>
+
+        <div>
+          <label for="message" class="block text-sm font-medium text-slate-700">Mensaje</label>
+          <textarea
+            id="message"
+            name="Mensaje"
+            rows={5}
+            required
+            placeholder="Cuéntanos en qué podemos ayudarte..."
+            class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 focus:outline-hidden"
+          ></textarea>
+        </div>
+
+        <button
+          type="submit"
+          class="rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-700"
+        >
+          Enviar mensaje
+        </button>
+      </form>
+    </div>
+  </section>
+</BaseLayout>

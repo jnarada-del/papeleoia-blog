@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_CONFIG } from '../lib/posts';
+---
+
+<BaseLayout
+  title={`Términos y condiciones | ${SITE_CONFIG.name}`}
+  description="Términos y condiciones de uso del sitio web PapeleoIA."
+>
+  <section class="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16">
+    <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+      Términos y condiciones de uso
+    </h1>
+    <p class="mt-3 text-sm text-slate-500">Última actualización: diciembre de 2026</p>
+
+    <div class="prose-article mt-8">
+      <h2>1. Aceptación de los términos</h2>
+      <p>
+        Al acceder y navegar por <strong>{SITE_CONFIG.name}</strong> ({SITE_CONFIG.url}),
+        aceptas cumplir con los presentes términos y condiciones de uso, así como con nuestra{' '}
+        <a href="/politica-de-privacidad/">Política de privacidad y cookies</a>.
+      </p>
+
+      <h2>2. Carácter informativo del contenido</h2>
+      <p>
+        Todos los artículos, tutoriales, prompts, fórmulas y ejemplos publicados en{' '}
+        {SITE_CONFIG.name} tienen un propósito estrictamente informativo y educativo. Aunque
+        revisamos y probamos nuestras guías, no garantizamos resultados específicos ni la
+        ausencia de cambios posteriores en las herramientas de terceros mencionadas.
+      </p>
+
+      <h2>3. Propiedad intelectual</h2>
+      <p>
+        Los textos, diseños, logotipos y estructura de este sitio pertenecen a{' '}
+        {SITE_CONFIG.name}, salvo que se indique lo contrario. Puedes compartir enlaces a
+        nuestros artículos citando siempre la fuente original. No está permitida la
+        reproducción íntegra con fines comerciales sin autorización previa por escrito.
+      </p>
+
+      <h2>4. Limitación de responsabilidad</h2>
+      <p>
+        {SITE_CONFIG.name} no será responsable de daños directos o indirectos derivados del
+        uso de la información publicada, de interrupciones temporales del servicio ni de las
+        políticas o funcionamiento de plataformas externas enlazadas.
+      </p>
+
+      <h2>5. Modificaciones</h2>
+      <p>
+        Nos reservamos el derecho de actualizar estos términos cuando sea necesario para
+        reflejar cambios legales o editoriales. Para cualquier consulta, contáctanos en{' '}
+        <a href={`mailto:${SITE_CONFIG.email}`}>{SITE_CONFIG.email}</a>.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

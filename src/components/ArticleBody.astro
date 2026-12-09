@@ -1,0 +1,27 @@
+---
+const html = await Astro.slots.render('default');
+const midAdHtml = '<div class="adsense-slot my-8" data-ad-position="middle"><!-- ADSENSE_SLOT --></div>';
+
+const closingTag = '</p>';
+const indices: number[] = [];
+let searchIndex = 0;
+
+while (true) {
+  const found = html.indexOf(closingTag, searchIndex);
+  if (found === -1) break;
+  indices.push(found + closingTag.length);
+  searchIndex = found + closingTag.length;
+}
+
+let outputHtml = html;
+if (indices.length >= 2) {
+  const midIndex = indices[Math.floor(indices.length / 2) - 1];
+  outputHtml = html.slice(0, midIndex) + midAdHtml + html.slice(midIndex);
+} else {
+  outputHtml = html + midAdHtml;
+}
+---
+
+<div class="prose-article">
+  <Fragment set:html={outputHtml} />
+</div>
