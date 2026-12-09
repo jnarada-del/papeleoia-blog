@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CATEGORIES, SITE_CONFIG, withBase } from '../lib/posts';
+---
+
+<BaseLayout
+  title={`Página no encontrada | ${SITE_CONFIG.name}`}
+  description="La página que buscas no existe o cambió de dirección. Estas son las guías disponibles en PapeleoIA."
+>
+  <section class="mx-auto max-w-3xl px-4 py-20 text-center sm:px-6">
+    <p class="font-display text-6xl font-semibold text-blue-600">404</p>
+    <h1 class="font-display mt-4 text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">
+      Esta página se perdió en el papeleo
+    </h1>
+    <p class="mx-auto mt-4 max-w-xl text-base leading-relaxed text-slate-600">
+      El enlace que abriste no existe o cambió de dirección. Vuelve al inicio para ver las guías
+      publicadas.
+    </p>
+
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a
+        href={withBase('/')}
+        class="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-600"
+      >
+        Volver al inicio
+      </a>
+      <a
+        href={withBase('/contacto/')}
+        class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition-colors hover:border-slate-400 hover:bg-slate-50"
+      >
+        Escribirnos
+      </a>
+    </div>
+
+    <div class="mt-12 border-t border-slate-200 pt-8">
+      <p class="text-[11px] font-bold tracking-[0.14em] text-slate-400 uppercase">
+        Explora por categoría
+      </p>
+      <div class="mt-4 flex flex-wrap justify-center gap-2">
+        {
+          CATEGORIES.map((cat) => (
+            <a
+              href={withBase(`/categoria/${cat.slug}/`)}
+              class="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:border-blue-300 hover:text-blue-700"
+            >
+              {cat.name}
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</BaseLayout>
