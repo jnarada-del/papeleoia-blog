@@ -187,9 +187,12 @@ const listJsonLd = {
           Cada guía se puede aplicar en menos de quince minutos.
         </p>
       </div>
-      <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-600">
-        {posts.length} {posts.length === 1 ? 'publicación' : 'publicaciones'}
-      </span>
+      <a
+        href={withBase('/sobre-nosotros/')}
+        class="text-xs font-semibold text-blue-600 hover:underline"
+      >
+        Criterio editorial →
+      </a>
     </div>
 
     {

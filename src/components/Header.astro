@@ -10,6 +10,16 @@ const isActive = (path: string) => currentPath.startsWith(path);
     class="h-0.5 w-full bg-gradient-to-r from-blue-600 via-sky-500 to-amber-400"
     aria-hidden="true"
   ></div>
+  <div
+    class="pointer-events-none absolute inset-x-0 bottom-0 h-[2px] bg-transparent"
+    aria-hidden="true"
+  >
+    <div
+      id="reading-progress"
+      class="h-full w-0 bg-gradient-to-r from-blue-600 via-sky-500 to-amber-400"
+    >
+    </div>
+  </div>
   <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
     <a
       href={withBase('/')}
@@ -120,5 +130,19 @@ const isActive = (path: string) => currentPath.startsWith(path);
       const isHidden = menu.classList.toggle('hidden');
       btn.setAttribute('aria-expanded', String(!isHidden));
     });
+  }
+
+  // Barra de progreso de lectura en el borde inferior de la cabecera.
+  const progress = document.getElementById('reading-progress');
+  if (progress) {
+    const update = () => {
+      const doc = document.documentElement;
+      const total = doc.scrollHeight - window.innerHeight;
+      const scrolled = Math.min(Math.max(window.scrollY, 0), Math.max(total, 1));
+      progress.style.width = `${total > 0 ? (scrolled / total) * 100 : 0}%`;
+    };
+    update();
+    document.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
   }
 </script>

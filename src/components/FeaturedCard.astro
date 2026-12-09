@@ -26,17 +26,17 @@ const href = withBase(`/posts/${post.id}/`);
       <img
         src={withBase(heroImage)}
         alt={title}
-        class="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04] sm:aspect-[16/11]"
+        class="aspect-[16/11] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04] sm:aspect-[16/10]"
         loading="eager"
         decoding="async"
       />
     ) : (
-      <div class="aspect-[4/3] w-full bg-gradient-to-br from-blue-600 to-sky-400 sm:aspect-[16/11]" />
+      <div class="aspect-[16/11] w-full bg-gradient-to-br from-blue-600 to-sky-400 sm:aspect-[16/10]" />
     )
   }
 
   <div
-    class="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/25 to-transparent"
+    class="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/75 to-slate-950/5"
     aria-hidden="true"
   >
   </div>
