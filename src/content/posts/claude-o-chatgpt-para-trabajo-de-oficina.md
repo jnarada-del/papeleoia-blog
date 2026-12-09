@@ -38,9 +38,9 @@ Este artículo se queda con la tercera, usando la segunda como mapa.
 | Búsqueda web con fuentes | Sí, en todos los planes | Sí, con enlaces a las fuentes |
 | Generación de imágenes | Sí, incluida (limitada en el plan gratuito) | No genera fotos ni ilustraciones; sí diagramas y gráficos |
 | Formatos de exportación | Según la función usada | Word, PDF, PowerPoint, Google Docs y HTML, según plantilla |
-| Conexiones | Apps según plan y región | Drive, Gmail, Calendar y Microsoft 365 |
+| Conexiones | Apps según plan y región | Drive, Gmail, Calendar y Microsoft 365, según plan |
 | Apps de escritorio | macOS y Windows | macOS, Windows y Linux |
-| Memoria entre conversaciones | Sí, con control por proyecto | Sí, en todos los planes |
+| Memoria entre conversaciones | Sí, con control por proyecto | Sí, y se puede desactivar en ajustes |
 | Uso compartido | Proyectos compartidos con lectura o edición | Compartir conversaciones y artefactos |
 
 Tres notas sobre esta tabla, porque las comparativas envejecen rápido:
