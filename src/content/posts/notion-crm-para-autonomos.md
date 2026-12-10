@@ -21,7 +21,7 @@ Esta guía monta solo la parte comercial —quién es el contacto, qué oportuni
 
 ## Qué debe hacer un CRM de autónomo (y qué no)
 
-Un CRM de autónomo tiene que responder tres preguntas en menos de diez segundos: **¿con quién hablé, ¿qué está pendiente con esa persona y ¿a quién le toca hoy?** Todo lo que no ayude a responderlas es decoración.
+Un CRM de autónomo tiene que responder tres preguntas en menos de diez segundos: **¿con quién hablé, qué está pendiente con esa persona y a quién le toca hoy?** Todo lo que no ayude a responderlas es decoración.
 
 Por eso este sistema no incluye embudos de ocho etapas, puntuaciones automáticas de leads ni paneles con doce gráficos. Un autónomo no tiene un equipo comercial mirando métricas: tiene dos horas entre proyectos y necesita saber a quién escribir antes de que se enfríe la conversación.
 
