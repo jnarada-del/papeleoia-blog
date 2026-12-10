@@ -65,6 +65,8 @@ Los dos leen PDF y documentos largos. La diferencia práctica está en cómo tra
 
 Los dos pueden escribir fórmulas y explicarlas, con el cuidado de siempre: hay que decirles el idioma de la interfaz y el separador de argumentos, o la fórmula llega con comas donde tu Excel espera punto y coma. Ese problema no es de Claude ni de ChatGPT, es de contexto; está explicado en [coma o punto y coma en Excel](/posts/punto-y-coma-o-coma-en-excel/).
 
+Si lo que te interesa es el asistente dentro de la propia hoja, esa es otra decisión: antes de contar con él, revisa por qué [Copilot no aparece en Excel](/posts/copilot-en-excel-no-aparece/) y si tu plan lo incluye.
+
 Donde sí hay diferencia: **Claude tiende a producir el archivo de hoja de cálculo** cuando se lo pides, y ChatGPT se apoya más en extensiones y en el trabajo dentro del propio chat. Si tu entregable es un archivo, pruébalo en los dos antes de decidir.
 
 ### Correos y textos cortos
