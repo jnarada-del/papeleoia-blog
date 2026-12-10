@@ -216,7 +216,7 @@ Al final del mes hazte una pregunta: ¿podrías decirme, sin abrir nada más, qu
 Depende de cuántas personas lo usen y de qué funciones necesites (historial de versiones, invitados, permisos, automatizaciones). Los límites cambian con frecuencia: revisa la página de precios oficial antes de decidir. Para una sola persona, el plan gratuito suele alcanzar para empezar.
 
 **¿Notion reemplaza a un CRM?**
-Para un negocio de servicios con pocos clientes y ciclos cortos, sí: una base de clientes con estado y próximo paso cubre lo esencial. Si necesitas embudos automáticos, correos masivos o integraciones con telefonía, necesitas un CRM dedicado.
+Para un negocio de servicios con pocos clientes y ciclos cortos, sí: una base de clientes con estado y próximo paso cubre lo esencial. Si lo que quieres es seguir oportunidades y propuestas, el [CRM en Notion para autónomos](/posts/notion-crm-para-autonomos/) monta solo esa parte. Si necesitas embudos automáticos, correos masivos o integraciones con telefonía, necesitas un CRM dedicado.
 
 **¿Puedo migrar lo que ya tengo en Excel?**
 Sí: importa el archivo como CSV y crea una base a partir de él. Antes de importar, deja una sola fila de encabezados, sin celdas combinadas y con las fechas en un único formato.
