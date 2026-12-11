@@ -132,6 +132,8 @@ Antes de pagar un plan nuevo solo por Copilot, conviene saber qué puedes hacer 
 | Complemento de ChatGPT para Excel | Trabajar dentro del libro desde un panel lateral | Requiere plan y que el administrador lo permita |
 | Gemini en Hojas de cálculo de Google | Lo mismo, si tu trabajo vive en Google | No sirve sobre un archivo de Excel en escritorio |
 
+Si te interesa esa última fila, la guía de [Gemini en Google Sheets](/posts/gemini-en-google-sheets/) explica qué planes lo incluyen, cómo usar la función AI en las celdas y qué límites tiene frente a las fórmulas normales.
+
 Dos cautelas que valen más que la comparación: si el archivo tiene datos de clientes, nóminas o información confidencial, no lo subas a un chat externo sin permiso de tu organización; y si tu tarea es pegar una tabla generada por un chat, hazlo con el método correcto para no romper el formato, como se explica en [cómo pegar una tabla de ChatGPT en Excel](/posts/como-pegar-una-tabla-de-chatgpt-en-excel/). Si tu duda real es qué herramienta elegir, la comparación de [Claude o ChatGPT para trabajo de oficina](/posts/claude-o-chatgpt-para-trabajo-de-oficina/) plantea una prueba de 30 minutos con tus propios archivos.
 
 ## Cómo comprobar que Copilot funciona antes de confiar en él

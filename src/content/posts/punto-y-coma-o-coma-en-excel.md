@@ -87,6 +87,8 @@ Hay una segunda vía, para quien prefiera no tocar la fórmula: desmarcar **"Usa
 
 El error más común al usar IA para Excel es pedir "dame una fórmula para sumar ventas". Sin saber cómo está armada tu hoja, el modelo adivina: inventa columnas, asume una configuración regional y devuelve nombres de función en inglés. El resultado falla y parece culpa de la IA, cuando el problema estaba en el pedido.
 
+Si trabajas en Hojas de cálculo de Google, una parte de este paso puede resolverse dentro de la propia hoja: Gemini genera la fórmula y, si da error, la revisa al pasar el cursor sobre la celda. Cómo se activa y qué límites tiene está en [Gemini en Google Sheets](/posts/gemini-en-google-sheets/).
+
 Estos cinco datos cambian todo. Cópialos y completa los corchetes:
 
 ```
