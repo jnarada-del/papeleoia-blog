@@ -181,6 +181,8 @@ Notion tiene automatizaciones propias (según el plan) y se puede conectar con M
 
 Regla general: **automatiza el flujo de información (registrar, avisar, recordar), no el juicio ni la relación con el cliente.** Una felicitación automática con el nombre equivocado cuesta más que no enviarla.
 
+La versión larga de esta tabla —cinco automatizaciones con su activador y su acción, las tres que solo añaden ruido y cómo medir si de verdad ahorran tiempo— está en [automatizaciones en Notion que ahorran trabajo](/posts/automatizaciones-en-notion/).
+
 ## Permisos y datos de clientes
 
 Antes de invitar a alguien, decide qué puede ver:

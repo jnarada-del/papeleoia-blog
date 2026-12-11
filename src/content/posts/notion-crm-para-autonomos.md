@@ -166,7 +166,7 @@ Lo que no se delega: decidir la etapa, poner la fecha de seguimiento y enviar el
 
 ### Lo que Notion no hace como CRM
 
-No avisa si el cliente abrió tu propuesta, no envía secuencias automáticas de correo y no registra llamadas por sí solo. Las automatizaciones de bases de datos dependen del plan que tengas, y los límites cambian con frecuencia: consúltalos en la página oficial de Notion antes de diseñar un flujo que dependa de ellas. Para el día a día de un autónomo, esas carencias suelen ser irrelevantes; si te bloquean de verdad, es señal de que necesitas un CRM dedicado.
+No avisa si el cliente abrió tu propuesta, no envía secuencias automáticas de correo y no registra llamadas por sí solo. Las automatizaciones de bases de datos dependen del plan que tengas, y los límites cambian con frecuencia: consúltalos en la página oficial de Notion antes de diseñar un flujo que dependa de ellas. Para el día a día de un autónomo, esas carencias suelen ser irrelevantes; si te bloquean de verdad, es señal de que necesitas un CRM dedicado. Los avisos internos (un contacto nuevo, una factura vencida) sí se pueden automatizar sin salir de Notion: están detallados en [las automatizaciones de Notion que ahorran trabajo](/posts/automatizaciones-en-notion/).
 
 ### Cinco errores que hacen que el CRM muera
 
