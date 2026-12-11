@@ -155,11 +155,11 @@ Y una sexta que no es un error: los invitados no pueden crear automatizaciones, 
 
 Una automatización no se mide por lo ingeniosa que es, sino por los minutos que quita. Prueba de dos semanas:
 
-- [ ] Nombre con verbo y objeto: `Avisar lead nuevo`, no `Automatización 3`.
-- [ ] Una automatización por base de datos al empezar. Cinco reglas a la vez no se depuran.
-- [ ] Apunta cuántas veces se disparó y cuántos minutos te habría costado hacerlo a mano.
-- [ ] Revisa cada viernes si alguna está pausada: una automatización pausada es peor que ninguna, porque crees que el aviso existe.
-- [ ] Decide: mantener, corregir o borrar. Borrar también es un resultado válido.
+- Nombre con verbo y objeto: `Avisar lead nuevo`, no `Automatización 3`.
+- Una automatización por base de datos al empezar. Cinco reglas a la vez no se depuran.
+- Apunta cuántas veces se disparó y cuántos minutos te habría costado hacerlo a mano.
+- Revisa cada viernes si alguna está pausada: una automatización pausada es peor que ninguna, porque crees que el aviso existe.
+- Decide: mantener, corregir o borrar. Borrar también es un resultado válido.
 
 La cuenta es simple: (minutos por tarea × veces al mes) − (minutos de mantenimiento al mes). Si el resultado es menor que diez minutos, bórrala: cada regla es una cosa más que revisar cuando algo falla.
 
