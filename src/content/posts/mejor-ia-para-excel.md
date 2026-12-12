@@ -164,7 +164,7 @@ Los importes cambian y dependen del país, así que este artículo no los repite
 - Trabaja sobre una copia y guarda el original con fecha.
 - Pide el plan antes de la edición y léelo: qué pestañas, qué rangos, qué se sobrescribe.
 - Comprueba el idioma de las funciones y el separador de tu configuración regional.
-- Recalcula a mano un total pequeña, de diez filas, y compáralo con el de la IA.
+- Recalcula a mano un total pequeño, de diez filas, y compáralo con el de la IA.
 - Inserta una fila y copia una fórmula hacia abajo para ver si las referencias aguantan.
 - Revisa el rango: la última fila del archivo tiene que estar dentro de lo procesado.
 - Pregunta qué supuestos usó y qué dejó fuera, y anota la respuesta junto al archivo.
