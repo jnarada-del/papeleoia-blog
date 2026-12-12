@@ -144,7 +144,7 @@ Una advertencia antes de pegar: una transcripción contiene voces, nombres y a v
 
 ## Paso 3: seis comprobaciones antes de enviar
 
-El acta se firma con tu nombre, así que la revisión no es opcional. Estas seis, en este orden:
+El acta se firma con tu nombre, así que la revisión no es opcional. Estas seis, en orden:
 
 - **Nombres y cargos.** La transcripción falla con apellidos y con nombres de empresa. Corrige la cabecera a mano antes de leer el resto.
 - **Acuerdos con respaldo.** Cada línea de la tabla de respaldo debe existir en la transcripción. Si no la encuentras, el acuerdo baja a Pendientes.
@@ -153,7 +153,7 @@ El acta se firma con tu nombre, así que la revisión no es opcional. Estas seis
 - **Marcas resueltas.** Ningún [REVISAR] puede llegar al documento final. Si no sabes resolverlo, pregunta a quien lo dijo antes de enviar.
 - **Lo que no debe constar.** Fuera datos personales que no hacen falta, comentarios fuera de lugar y todo lo que alguien pidió dejar por escrito que no apareciera.
 
-Presupuesto realista de tiempo para una reunión de 45 minutos:
+Presupuesto realista para una reunión de 45 minutos:
 
 ![Revisar el acta con lupa y una lista con casillas marcadas y una marca de aviso en coral.](/images/post-acta-reunion-verificar.jpg)
 
