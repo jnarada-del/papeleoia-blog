@@ -195,7 +195,7 @@ Depende del tipo de correo. En los repetitivos (estado, seguimiento, resumen de 
 
 Guarda los seis prompts en un documento, ajusta el tono una vez con dos ejemplos de tu empresa y revisa siempre con la lista de diez puntos. Con eso, escribir un correo deja de ser una tarea de quince minutos y pasa a ser una de tres, sin que se note que hubo un borrador automático detrás.
 
-Si además exportas tablas o listas desde esos correos a una hoja de cálculo, el paso siguiente es [cómo pegar una tabla de ChatGPT en Excel](/posts/como-pegar-una-tabla-de-chatgpt-en-excel/) sin que se rompa el formato.
+Si además exportas tablas o listas desde esos correos a una hoja de cálculo, el paso siguiente es [cómo pegar una tabla de ChatGPT en Excel](/posts/como-pegar-una-tabla-de-chatgpt-en-excel/) sin que se rompa el formato. Y si lo que tienes que mandar después de la reunión es el acta, [acta de reunión con IA: del audio al documento](/posts/acta-de-reunion-con-ia/) sigue el mismo principio de verificación aplicado a acuerdos y tareas.
 
 ---
 
