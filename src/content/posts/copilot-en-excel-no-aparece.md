@@ -179,7 +179,7 @@ En los planes Personal y Familia, solo el titular de la suscripción puede usar 
 **¿Copilot puede cambiar mi hoja sin pedirme permiso?**
 Depende del modo. En el modo de edición, Copilot hace los cambios directamente en el libro; en el modo de plan, propone un plan antes de tocar nada; en el de chat, responde sin modificar. Para un libro importante, empieza por el modo de plan y trabaja siempre sobre una copia.
 
-Si Copilot no está en tu plan y no piensas cambiarlo, no pierdes nada: el trabajo de oficina se resuelve con un chat externo bien usado y una verificación cuidadosa de los números. Elige la herramienta con una prueba corta, no con una lista de funciones.
+Si Copilot no está en tu plan y no piensas cambiarlo, no pierdes nada: el trabajo de oficina se resuelve con un chat externo bien usado y una verificación cuidadosa de los números. Elige la herramienta con una prueba corta, no con una lista de funciones: en [mejor IA para Excel](/posts/mejor-ia-para-excel/) hay siete pruebas que puedes correr sobre una copia de tu propio libro antes de pagar otra licencia.
 
 ---
 
