@@ -170,6 +170,8 @@ Los importes cambian y dependen del país, así que este artículo no los repite
 - Pregunta qué supuestos usó y qué dejó fuera, y anota la respuesta junto al archivo.
 - Mira el resultado antes de compartirlo: en Copilot y en Claude, lo guardado lo ve cualquiera con acceso.
 
+![Revisar celdas una por una antes de compartir el libro](/images/post-ia-excel-revisar-celdas.jpg)
+
 ## Preguntas frecuentes
 
 **¿Puedo usar ChatGPT gratis con mi Excel?**
