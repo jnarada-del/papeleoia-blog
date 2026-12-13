@@ -8,6 +8,7 @@ tags:
   - automatizacion
   - productividad
   - prompts
+heroImage: "/images/hero-informe-semanal.jpg"
 draft: false
 ---
 
@@ -35,6 +36,8 @@ Antes de resumir cifras, asegúrate de que tu tabla no tenga espacios sobrantes 
 
 Si trabajas con fechas importadas como texto, solicita una fórmula de conversión explícita para evitar errores en tablas dinámicas posteriores.
 
+![Tabla desordenada con celdas y datos sueltos que un embudo y una escoba convierten en filas ordenadas.](/images/post-informe-semanal-limpieza.jpg)
+
 ## Paso 2: Prompt plantilla para fórmulas y resúmenes
 
 Copia y adapta esta plantilla cada vez que necesites automatizar un cálculo recurrente en tu hoja:
@@ -50,6 +53,8 @@ Una vez que tu hoja calcula los totales de forma automática, el siguiente paso 
 - **Logro principal de la semana** con variación porcentual.
 - **Punto de atención** si alguna categoría cayó por debajo del objetivo.
 - **Próximo paso sugerido** para la reunión de seguimiento.
+
+![Un resumen con viñetas y un gráfico sale del portátil como un avión de papel hacia un sobre.](/images/post-informe-semanal-resumen.jpg)
 
 ## Conclusión
 
