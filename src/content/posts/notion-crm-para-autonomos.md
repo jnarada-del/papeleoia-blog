@@ -197,4 +197,4 @@ Solo lo necesario para trabajar: nombre, contacto y notas de la relación. Consu
 
 Un CRM de autónomo no se juzga por lo bonito que queda en una captura, sino porque el viernes siguiente siga teniendo fechas verdaderas. Tres bases, una vista llamada Hoy, una fórmula que dice cuánto lleva parada cada venta y diez minutos a la semana: con eso se deja de perder clientes por olvido.
 
-Abre Notion ahora y crea la primera base con las tres conversaciones que tengas abiertas esta semana. Si al terminar sabes exactamente a quién escribir mañana, ya tienes un CRM; lo demás es ampliación.
+Abre Notion ahora y crea la primera base con las tres conversaciones que tengas abiertas esta semana. Si al terminar sabes exactamente a quién escribir mañana, ya tienes un CRM; lo demás es ampliación. Y si la mayoría de esas conversaciones llegan por WhatsApp, conviene decidir antes qué responde un bot y qué responde una persona: está en [automatizar WhatsApp Business con IA](/posts/automatizar-whatsapp-business-con-ia/).
