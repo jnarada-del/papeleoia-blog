@@ -13,7 +13,7 @@ heroImage: "/images/hero-informe-ventas.jpg"
 draft: false
 ---
 
-Es el último día del mes y el resumen de ventas sigue sin salir. Abres el export del sistema de caja, lo pegas en la hoja de siempre y a la media hora sigues peleando con una suma que no cuadra con lo que cobraste. Entonces aparece la idea de siempre: que lo haga la IA.
+Es el último día del mes y el resumen de ventas sigue sin salir. Descargas el listado del sistema de caja, lo pegas en la hoja de siempre y a la media hora sigues peleando con una suma que no cuadra con lo que cobraste. Entonces aparece la idea de siempre: que lo haga la IA.
 
 La IA sirve, pero no para eso que le estás pidiendo. No arregla una tabla mal cortada ni descubre por qué tu total no coincide con el banco. Lo que hace bien es la parte que te da pereza escribir: convertir cifras que ya están correctas en cuatro párrafos que se leen en dos minutos.
 
@@ -90,7 +90,7 @@ Antes de escribir nada, revisa estos cuatro puntos. Casi todos los «no me cuadr
   </tbody>
 </table>
 
-Y un detalle que solo aparece cuando exportas: **la fecha y hora del archivo**. Muchos sistemas exportan en otra zona horaria o con la fecha en formato distinto al de tu hoja. Si el export trae `12/03/2026` y tu Excel espera día primero, medio mes se va al mes equivocado. Antes de cerrar, comprueba la primera y la última fila del mes: si la primera no es el día 1, el corte está mal.
+Y un detalle que solo aparece cuando descargas el archivo: **la fecha y hora del listado**. Muchos sistemas exportan en otra zona horaria o con la fecha en formato distinto al de tu hoja. Si el archivo trae `12/03/2026` y tu Excel espera día primero, medio mes se va al mes equivocado. Antes de cerrar, comprueba la primera y la última fila del mes: si la primera no es el día 1, el corte está mal.
 
 ## Vendido no es cobrado: la columna que casi nadie pone
 
@@ -173,7 +173,7 @@ La última sección es la que casi nadie escribe y la que convierte el informe e
 
 Cinco minutos aquí evitan el correo de corrección al día siguiente.
 
-- **Cuadra el total con la fuente.** Suma la columna del export original y compara con la celda del resumen. Si no coincide al céntimo, no sigas: el problema está en el corte o en las filas duplicadas.
+- **Cuadra el total con la fuente.** Suma la columna del archivo original y compara con la celda del resumen. Si no coincide exactamente, no sigas: el problema está en el corte o en las filas duplicadas.
 - **Cuenta las filas.** Un mes normal tiene un número reconocible de líneas. Si el mes pasado fueron 480 y este salen 1.200, algo se duplicó al pegar.
 - **Mira la primera y la última fecha.** Deben ser el día 1 y el último del mes que estás informando.
 - **Comprueba devoluciones y pedidos cancelados.** Que estén restados del total y explicados aparte.
@@ -211,13 +211,13 @@ Puede. Un modelo de lenguaje no es una calculadora: si le pides que sume una col
 
 Sí, con una condición: tiene que existir un registro. Si los pedidos se cierran en el chat y no se anotan en ningún sitio, no hay nada que resumir. Anotar cada pedido en una fila —aunque sea al final del día— es el paso previo, y es el que más trabajo ahorra después.
 
-### ¿Se lo puedo enviar así a mi asesoría?
+### ¿Se lo puedo enviar así a quien lleva mi contabilidad?
 
-Pregúntales qué formato necesitan. Un informe de gestión y un cierre contable no son lo mismo: el primero te dice cómo va el negocio, el segundo alimenta impuestos y cuentas anuales. Este documento sirve para lo primero y como resumen de apoyo para lo segundo, no como sustituto.
+Pregunta qué formato necesita. Un informe de gestión y un cierre contable no son lo mismo: el primero te dice cómo va el negocio, el segundo alimenta impuestos y cuentas anuales. Este documento sirve para lo primero y como resumen de apoyo para lo segundo, no como sustituto.
 
 ### ¿Qué hago si los números no cuadran?
 
-En este orden: compara el total de la hoja con el del export original, cuenta las filas, revisa la primera y la última fecha, y busca pedidos repetidos o partidos. En la mayoría de los casos el error está en uno de esos cuatro puntos y no hace falta tocar la IA.
+En este orden: compara el total de la hoja con el del archivo original, cuenta las filas, revisa la primera y la última fecha, y busca pedidos repetidos o partidos. En la mayoría de los casos el error está en uno de esos cuatro puntos y no hace falta tocar la IA.
 
 ## Para cerrar
 
