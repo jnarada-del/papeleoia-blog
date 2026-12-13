@@ -75,6 +75,12 @@ export const CATEGORIES: CategoryInfo[] = [
     description:
       'Análisis honestos, comparativas y tutoriales paso a paso de las mejores aplicaciones de IA.',
   },
+  {
+    name: 'Pequeños negocios',
+    slug: 'pequenos-negocios',
+    description:
+      'IA aplicada al día a día de un negocio pequeño: ventas, cobros, clientes y tareas que se repiten cada semana.',
+  },
 ];
 
 export function slugifyCategory(category: string): string {

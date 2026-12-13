@@ -188,6 +188,8 @@ Una vez que la tabla está en la hoja, el trabajo repetitivo empieza: actualizar
 
 Si haces este proceso más de dos veces por semana, el siguiente paso no es otro truco de pegado: es dejar de pegar. Una hoja con encabezados fijos, una fórmula que se arrastra sola y, si el volumen crece, una automatización que escriba las filas por ti.
 
+Cuando la tabla ya está limpia y lo que falta es el texto que la acompaña, [informe mensual de ventas con IA](/posts/informe-mensual-de-ventas-con-ia/) tiene el prompt y la lista de comprobación para no enviar cifras que no cuadran.
+
 ---
 
 *Verificado en diciembre de 2026 con Excel 365 (interfaz en español) y Google Sheets. Los nombres de menú pueden variar según la versión.*
