@@ -69,7 +69,7 @@ Business cuesta 20 dólares por persona al mes y no es un plan de contenido, es 
 - **Historial de 90 días y 512 GB** de almacenamiento, más 10 GB por miembro.
 - **SSO de SAML, verificación de páginas, permisos específicos de base de datos y espacios de equipo privados**, que son los que impiden que alguien vea lo que no debe.
 
-Si el equipo es de tres personas y solo una usa la IA a diario, pagar Business para los tres es caro: se paga por licencia, no por uso. En ese caso, la cuenta de quien la usa puede ir en Business y el resto en Plus, siempre que la administración del espacio lo permita.
+Si el equipo es de tres personas y solo una usa la IA a diario, pagar Business para los tres pesa: se paga por licencia, no por uso. La salida no es mezclar planes dentro del mismo espacio —el plan se aplica y se factura por espacio de trabajo— sino valorar si la IA debe vivir en ese espacio o en una cuenta aparte. Una misma persona puede pertenecer a varios espacios con planes distintos, pero el contenido no se comparte entre ellos sin duplicarlo.
 
 ## ¿La IA viene incluida en el plan gratuito? No, y aquí está la trampa
 
