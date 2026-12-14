@@ -229,6 +229,8 @@ Un negocio pequeño no necesita un sistema que impresione en una captura de pant
 
 Si ya tienes claro qué clientes, proyectos y tareas llevas esta semana, tienes todo lo necesario para montarlo hoy. Si todavía no lo tienes claro, ninguna plantilla te lo va a resolver: primero escribe la lista en papel, después pásala a Notion.
 
+Y si en algún momento aparece el aviso de que te has quedado sin bloques, antes de pagar conviene saber qué estás comprando: [Notion gratis vs de pago](/posts/notion-gratis-vs-pago/) compara los límites reales del plan gratuito con lo que añaden Plus y Business.
+
 ---
 
 *Verificado en diciembre de 2026. Los planes, límites y funciones de IA de Notion cambian con frecuencia; revisa la documentación oficial antes de tomar decisiones de compra.*
