@@ -193,7 +193,7 @@ Con dos avisos: los complementos de Excel no ven un archivo que solo existe en l
 
 Si después de las pruebas el problema es que el botón no aparece, la guía de [Copilot en Excel no aparece](/posts/copilot-en-excel-no-aparece/) repasa las causas por licencia y por versión. Si trabajas en Hojas de cálculo, [Gemini en Google Sheets](/posts/gemini-en-google-sheets/) explica qué plan lo incluye y qué hace la función `=AI()` en una celda.
 
-Si el uso que le vas a dar es el informe del mes, [informe mensual de ventas con IA](/posts/informe-mensual-de-ventas-con-ia/) muestra el reparto que funciona en un negocio pequeño: la hoja calcula, la IA redacta y tú compruebas.
+Si el uso que le vas a dar es el informe del mes, [informe mensual de ventas con IA](/posts/informe-mensual-de-ventas-con-ia/) muestra el reparto que funciona en un negocio pequeño: la hoja calcula, la IA redacta y tú compruebas. Y si lo que revisas son documentos y no celdas, [Gemini Notebook para trabajo real](/posts/gemini-notebook-limites/) explica dónde están sus límites hoy.
 
 Queda una decisión pequeña: elige una herramienta, corre las siete pruebas en una copia de tu libro real y anota cuántas pasa. Con ese número ya no hace falta otra comparativa.
 
