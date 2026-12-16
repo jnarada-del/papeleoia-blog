@@ -197,6 +197,8 @@ Guarda los seis prompts en un documento, ajusta el tono una vez con dos ejemplos
 
 Si además exportas tablas o listas desde esos correos a una hoja de cálculo, el paso siguiente es [cómo pegar una tabla de ChatGPT en Excel](/posts/como-pegar-una-tabla-de-chatgpt-en-excel/) sin que se rompa el formato. Y si lo que tienes que mandar después de la reunión es el acta, [acta de reunión con IA: del audio al documento](/posts/acta-de-reunion-con-ia/) sigue el mismo principio de verificación aplicado a acuerdos y tareas.
 
+Cuando el correo lleva un documento adjunto para un cliente de otro país, el paso previo es traducirlo sin que se muevan las tablas ni las cifras: [traducir un documento con IA sin perder el formato](/posts/traducir-documento-con-ia/) reúne las rutas y las comprobaciones antes de enviarlo.
+
 ---
 
 *Prompts y recomendaciones revisados en diciembre de 2026. Los modelos cambian su comportamiento entre versiones: prueba los prompts con un correo real antes de usarlos en un envío importante.*

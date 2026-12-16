@@ -204,6 +204,8 @@ Cada vez que le pidas una fórmula a una IA, pide **las dos versiones** desde el
 
 Si trabajas con hojas que otras personas también editan, añade una línea al documento: "separador `;`, decimal `,`". Es lo mínimo para que el próximo que abra el archivo no repita este mismo artículo.
 
+El mismo separador da problemas fuera de la hoja cuando el archivo viaja a otro país: al traducir un documento, `1.234,56` puede convertirse en `1,234.56` sin que ninguna herramienta avise. Lo tienes en [traducir un documento con IA sin perder el formato ni las cifras](/posts/traducir-documento-con-ia/).
+
 ---
 
 *Última verificación de menús y mensajes: diciembre de 2026. Las rutas de Excel pueden variar ligeramente según la versión y el idioma de la interfaz.*
