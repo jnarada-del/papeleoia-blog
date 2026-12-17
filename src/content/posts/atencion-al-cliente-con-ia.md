@@ -156,14 +156,14 @@ El tercero es el traspaso, el que más se olvida: «Te paso con [nombre], que ll
 
 ## Primera semana: lista de comprobación
 
-- [ ] Reunir las últimas 60 conversaciones de todos los canales.
-- [ ] Clasificarlas en los cinco tipos y contar cuántas se resolvieron con un mensaje.
-- [ ] Escribir el libro de respuestas con las tres preguntas más repetidas.
-- [ ] Decidir el nivel de cada tipo de consulta y anotarlo.
-- [ ] Redactar el aviso de que es una IA y el mensaje de espera.
-- [ ] Probar diez conversaciones reales en modo borrador, aprobando a mano cada respuesta.
-- [ ] Revisar qué respuestas hubo que corregir y añadirlas al libro.
-- [ ] Fijar en el calendario la revisión mensual de los cuatro números.
+- Reunir las últimas 60 conversaciones de todos los canales.
+- Clasificarlas en los cinco tipos y contar cuántas se resolvieron con un mensaje.
+- Escribir el libro de respuestas con las tres preguntas más repetidas.
+- Decidir el nivel de cada tipo de consulta y anotarlo.
+- Redactar el aviso de que es una IA y el mensaje de espera.
+- Probar diez conversaciones reales en modo borrador, aprobando a mano cada respuesta.
+- Revisar qué respuestas hubo que corregir y añadirlas al libro.
+- Fijar en el calendario la revisión mensual de los cuatro números.
 
 ## Cuándo no usar esto
 
