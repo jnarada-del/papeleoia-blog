@@ -181,6 +181,8 @@ Depende del modo. En el modo de edición, Copilot hace los cambios directamente 
 
 Si Copilot no está en tu plan y no piensas cambiarlo, no pierdes nada: el trabajo de oficina se resuelve con un chat externo bien usado y una verificación cuidadosa de los números. Elige la herramienta con una prueba corta, no con una lista de funciones: en [mejor IA para Excel](/posts/mejor-ia-para-excel/) hay siete pruebas que puedes correr sobre una copia de tu propio libro antes de pagar otra licencia.
 
+Si el problema es en Word, los requisitos de licencia son casi los mismos, pero lo que Copilot hace con el documento y algunas rutas de activación cambian: lo tienes en [Copilot en Word no aparece](/posts/copilot-en-word-no-aparece/).
+
 ---
 
 *Requisitos, rutas de menú y nombres de licencia verificados en la documentación oficial de Microsoft en diciembre de 2026. Los planes, las etiquetas de licencia y la disponibilidad por región cambian con frecuencia: confirma en las páginas de Microsoft antes de contratar o de pedir un cambio a tu administrador.*

@@ -53,7 +53,7 @@ Cuatro detalles que decide la letra pequeña de Microsoft:
 - **Requiere suscripción.** La función está disponible para suscriptores de Microsoft 365 y para Office 2021, con conexión a internet y las experiencias conectadas de Office activadas. Sin eso, el menú existe pero no traduce el documento entero.
 - **El formato se conserva en general, no siempre.** La propia documentación avisa de que el resultado puede variar según la estructura, la longitud y el idioma, y pide revisar diseños, títulos, tablas y espaciado después de traducir. No es una advertencia de trámite: es donde aparecen los problemas.
 - **Traducir selección no es lo mismo.** `Traducir selección` trabaja sobre el texto que marcas y ofrece el resultado en el panel lateral; sirve para una frase o un párrafo dudoso, no para el documento.
-- **Copilot no es el traductor.** Copilot en Word puede adaptar el contenido a un público, un tono o una frase concreta; el traductor crea una copia traducida directa. Si necesitas fidelidad al original, usa el traductor; si necesitas reescritura para otro mercado, usa Copilot y revísalo más.
+- **Copilot no es el traductor.** Copilot en Word puede adaptar el contenido a un público, un tono o una frase concreta; el traductor crea una copia traducida directa. Si necesitas fidelidad al original, usa el traductor; si necesitas reescritura para otro mercado, usa Copilot y revísalo más. Si el botón de Copilot no te aparece, las causas están en [Copilot en Word no aparece](/posts/copilot-en-word-no-aparece/).
 
 Tres funciones distintas, fácilmente confundibles, hacen cosas distintas:
 
