@@ -41,7 +41,7 @@ Antes de tocar nada, busca tres señales:
 2. **Un aviso en el chat.** Si contestas a mano, el agente se pausa en ese chat hasta que lo reactives.
 3. **Respuestas automáticas que dejaron de salir.** Cuando el agente está conectado, los mensajes de bienvenida se desactivan automáticamente.
 
-Si activas el agente en un chat donde ya conversabas, no responderá hasta que el chat lleve siete días inactivo, salvo que toques **Reiniciar respuestas de IA en este chat**. Y si el agente considera que un cliente necesita atención humana, te llega una notificación.
+Si activas el agente en un chat donde ya conversabas, no responderá hasta que el chat lleve siete días inactivo, salvo que toques **Reiniciar respuestas de IA en este chat**.
 
 ## Los cuatro interruptores: dónde está cada uno
 
@@ -121,7 +121,7 @@ La configuración es por entidad (número de WhatsApp, cuenta de empresa de Inst
 
 ## Cuánto cuesta y qué plan tendrías que revisar
 
-En la app, Meta dice que el agente se puede usar gratis cada mes hasta un límite incluido que no publica; hay más respuestas con los planes Meta One y la app sigue siendo gratuita. Si se agota el límite, la ayuda propone suscribirse a Meta One o esperar a que se renueve.
+En la app, Meta dice que el agente se puede usar gratis cada mes hasta un límite incluido que no publica; hay más respuestas con los planes Meta One y la app sigue siendo gratuita.
 
 <table>
   <thead>
@@ -136,7 +136,7 @@ En la app, Meta dice que el agente se puede usar gratis cada mes hasta un límit
   </tbody>
 </table>
 
-Meta anunció el 15 de septiembre de 2026 cuatro planes Meta One (Essential, Advanced, Expert y Max) con precios desde 14,99 dólares al mes (Essential), 49,99 (Advanced), 149 (Expert) y 499 (Max), variables por país. Está en prueba limitada y puede dar 7 días de prueba gratuita a nuevos suscriptores que cumplan los requisitos; para ver qué tienes, abre **Configuración → Suscripciones** en la app. Suscribirte a un plan que incluya el agente no garantiza tener acceso.
+Meta anunció el 15 de septiembre de 2026 cuatro planes Meta One (Essential, Advanced, Expert y Max) con precios desde 14,99 dólares al mes (Essential), 49,99 (Advanced), 149 (Expert) y 499 (Max), variables por país. Está en prueba limitada y puede dar 7 días de prueba gratuita a nuevos suscriptores que cumplan los requisitos; para ver qué tienes, abre **Configuración → Suscripciones** en la app.
 
 ## Qué hacer después de desactivarlo
 
@@ -206,7 +206,7 @@ En la app es gratis hasta un límite mensual incluido que Meta no publica, y hay
 
 ### ¿Por qué no me aparece «Agente de IA» en Herramientas?
 
-Porque Meta Business Agent todavía no está disponible para tu negocio: está solo en algunos países y para empresas seleccionadas, no habla todos los idiomas y la opción puede tardar en llegar. Puedes pedir la lista de espera; que no aparezca no es un fallo de tu cuenta.
+Porque Meta Business Agent todavía no está disponible para tu negocio: está solo en algunos países y para empresas seleccionadas, no habla todos los idiomas y la opción puede tardar en llegar. Puedes pedir la lista de espera.
 
 ---
 
