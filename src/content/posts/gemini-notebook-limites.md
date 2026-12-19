@@ -197,4 +197,4 @@ Puedes añadir una hoja de Google como fuente, con un límite actual de 100.000 
 
 *Última verificación: diciembre de 2026.*
 
-El cambio de nombre no te obliga a migrar nada; lo que sí conviene revisar es cómo reparte el equipo los cuadernos y quién verifica las citas. Dos lecturas para el paso siguiente: [actas de reunión con IA](/posts/acta-de-reunion-con-ia/) y [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/).
+El cambio de nombre no te obliga a migrar nada; lo que sí conviene revisar es cómo reparte el equipo los cuadernos y quién verifica las citas. Dos lecturas para el paso siguiente: [actas de reunión con IA](/posts/acta-de-reunion-con-ia/) y [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/). Si lo que quieres revisar es cuánta cuota consume ChatGPT —incluido Work y Codex— y cómo se consulta, está en [ChatGPT Work y el modo agente](/posts/chatgpt-work-y-modo-agente/).

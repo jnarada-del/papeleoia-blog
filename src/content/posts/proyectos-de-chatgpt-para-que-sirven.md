@@ -165,7 +165,7 @@ Sí, y es donde más rinde: un proyecto por cliente con su contexto ahorra repet
 
 No montes cinco proyectos el primer día. Elige la tarea que repites cada semana, escribe instrucciones de diez líneas, sube tres archivos y haz una prueba. Si la primera salida te ahorra quince minutos, el proyecto se queda; si no, el problema está en las instrucciones y es más rápido arreglarlas que empezar de nuevo.
 
-Lo que no conviene es seguir pegando el mismo contexto cada lunes. Ese trabajo ya lo puede hacer un proyecto.
+Lo que no conviene es seguir pegando el mismo contexto cada lunes. Ese trabajo ya lo puede hacer un proyecto. Y si la tarea no es solo redactar sino producir un entregable (diapositivas, un archivo en la nube, un sitio), ChatGPT Work —que desde diciembre de 2026 vive dentro de la misma conversación— es la pieza siguiente: [ChatGPT Work y el modo agente: qué cambió y cómo usarlo](/posts/chatgpt-work-y-modo-agente/).
 
 ---
 

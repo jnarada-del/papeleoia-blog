@@ -212,6 +212,8 @@ Es donde más rinde, porque cada hora liberada es tuya. Pero empieza por una sol
 
 Si hoy solo puedes hacer una cosa, abre una hoja con las seis columnas y anota las tres tareas que has hecho esta mañana. En una semana tendrás la lista ordenada por minutos al mes, y la primera automatización habrá aparecido sola.
 
+Si tu tarea repetida termina en un entregable (diapositivas, informe, archivo) y quieres delegarla dentro de ChatGPT, [ChatGPT Work y el modo agente](/posts/chatgpt-work-y-modo-agente/) explica cómo funciona la función de agente unificada, qué consume cuota y cómo verificar el resultado.
+
 Para las piezas que ya tienes medio resueltas, estas guías ahorran el trabajo de empezar de cero: el [informe mensual de ventas con IA](/posts/informe-mensual-de-ventas-con-ia/) si tu tarea larga es el informe, los [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/) si lo que repites es escribir, y las [automatizaciones en Notion](/posts/automatizaciones-en-notion/) si tu registro vive en una base de datos y no en una hoja.
 
 *Última verificación: diciembre de 2026.*
