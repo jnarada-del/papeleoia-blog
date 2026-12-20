@@ -177,4 +177,4 @@ Español neutro, sin localismos y de `tú`, y con `ustedes` en plural. Si el tex
 
 *Última verificación: diciembre de 2026.*
 
-Traducir bien un documento es sobre todo decidir la ruta antes de abrir la herramienta y revisar después como si el texto fuera ajeno. Dos lecturas para el paso siguiente: [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/) para el tono, y [límites de Gemini Notebook](/posts/gemini-notebook-limites/) si lo que tienes que traducir es un PDF largo que además quieres resumir.
+Traducir bien un documento es sobre todo decidir la ruta antes de abrir la herramienta y revisar después como si el texto fuera ajeno. Dos lecturas para el paso siguiente: [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/) para el tono, y [límites de Gemini Notebook](/posts/gemini-notebook-limites/) si lo que tienes que traducir es un PDF largo que además quieres resumir. Si el archivo es un documento de Word que vas a seguir editando, [ChatGPT en Word](/posts/chatgpt-en-word/) explica cómo usar el complemento oficial dentro del propio documento.

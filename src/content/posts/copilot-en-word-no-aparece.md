@@ -238,6 +238,6 @@ Lo más habitual es que el navegador bloquee las cookies de terceros, que Copilo
 
 No estrenes Copilot con el informe que vas a presentar mañana. Elige un documento que domines, pídele un resumen y la reescritura de un párrafo, y compáralos con lo que escribirías tú. En media hora sabrás si te sirve.
 
-Para seguir: si lo que llega a Word son notas de reunión, el [acta de reunión con IA](/posts/acta-de-reunion-con-ia/) explica cómo pasarlas al documento sin inventar asistentes ni acuerdos; si lo que quieres pulir es un correo, los [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/) traen seis prompts y una lista de control; y si dudas si tu suscripción merece la pena, en [mejor IA para Excel](/posts/mejor-ia-para-excel/) hay siete pruebas que se aplican igual a Word.
+Si ya pagas ChatGPT y buscas su complemento oficial dentro de Word, [ChatGPT en Word](/posts/chatgpt-en-word/) explica cómo instalarlo, qué cambia con la versión actualizada y sus límites. Para seguir: si lo que llega a Word son notas de reunión, el [acta de reunión con IA](/posts/acta-de-reunion-con-ia/) explica cómo pasarlas al documento sin inventar asistentes ni acuerdos; si lo que quieres pulir es un correo, los [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/) traen seis prompts y una lista de control; y si dudas si tu suscripción merece la pena, en [mejor IA para Excel](/posts/mejor-ia-para-excel/) hay siete pruebas que se aplican igual a Word.
 
 *Última verificación: diciembre de 2026.*
