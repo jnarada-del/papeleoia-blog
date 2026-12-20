@@ -105,7 +105,7 @@ Antes de editar: enumera las celdas y los rangos que vas a tocar y espera mi con
 Entregable: explica la cadena de fórmulas, propón la fórmula corregida y una forma de comprobarla.
 ```
 
-![Captura ilustrada de la barra lateral de ChatGPT en Excel con una hoja de cálculo abierta.](/images/post-chatgpt-excel-instalar.jpg)
+![Ilustración de la instalación del complemento: una hoja de cálculo vacía con su barra de herramientas y una pieza de rompecabezas que encaja en el lateral.](/images/post-chatgpt-excel-instalar.jpg)
 
 ## Lo nuevo de diciembre de 2026: historial y Codex
 
@@ -157,7 +157,7 @@ Antes de subir un libro de la empresa, ten en cuenta:
 
 Si el libro tiene datos personales, nóminas o clientes, trabaja sobre una copia, quita nombres y correos antes de la primera prueba y no pegues lo que no harías salir de la empresa.
 
-![Persona revisando una copia de la hoja antes de aceptar los cambios propuestos por el complemento.](/images/post-chatgpt-excel-limites.jpg)
+![Dos hojas de cálculo vacías sobre una mesa, una lupa y fichas de verificación para comprobar las cifras antes de dar por buena una edición.](/images/post-chatgpt-excel-limites.jpg)
 
 ## Lista de control antes de confiar en las cifras
 
