@@ -162,7 +162,7 @@ No se cobran, pero solo acceden a las páginas concretas a las que se les invita
 
 ### ¿Puedo usar Notion AI sin pagar Business?
 
-Solo como prueba limitada en Gratuito y Plus, y con un detalle importante: pasar de Gratuito a Plus no renueva esa prueba. Para uso continuado hacen falta créditos de un plan que los incluya, o comprar créditos aparte desde la administración del espacio.
+Solo como prueba limitada en Gratuito y Plus, y con un detalle importante: pasar de Gratuito a Plus no renueva esa prueba. Para uso continuado hacen falta créditos de un plan que los incluya, o comprar créditos aparte desde la administración del espacio. Las cuatro vías gratuitas, sus requisitos y sus trampas están en [Notion AI gratis](/posts/notion-ai-gratis/).
 
 ### ¿Qué pasa si supero los bloques del plan gratuito?
 
