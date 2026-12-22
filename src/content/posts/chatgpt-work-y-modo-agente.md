@@ -145,7 +145,7 @@ Por qué funciona cada bloque: el objetivo y el contexto le dicen qué recortar;
   </tbody>
 </table>
 
-Si repites la misma tarea cada semana, el proyecto sigue siendo la pieza adecuada: [Proyectos de ChatGPT: para qué sirven](/posts/proyectos-de-chatgpt-para-que-sirven/) explica cómo montarlo. Para decidir qué tareas delegar y cómo medir el ahorro, está [Automatizar tareas repetitivas con IA](/posts/automatizar-tareas-repetitivas-con-ia/); para comparar los límites de otra herramienta, [Gemini Notebook: límites y uso en el trabajo](/posts/gemini-notebook-limites/). Y para un entregable de siempre, [Acta de reunión con IA](/posts/acta-de-reunion-con-ia/) muestra cómo encajar un prompt así en el documento final.
+Si repites la misma tarea cada semana, el proyecto sigue siendo la pieza adecuada: [Proyectos de ChatGPT: para qué sirven](/posts/proyectos-de-chatgpt-para-que-sirven/) explica cómo montarlo. Para decidir qué tareas delegar y cómo medir el ahorro, está [Automatizar tareas repetitivas con IA](/posts/automatizar-tareas-repetitivas-con-ia/); para comparar los límites de otra herramienta, [Gemini Notebook: límites y uso en el trabajo](/posts/gemini-notebook-limites/). Y para un entregable de siempre, [Acta de reunión con IA](/posts/acta-de-reunion-con-ia/) muestra cómo encajar un prompt así en el documento final. Si buscas la forma más rápida de hacer una consulta suelta sin abrir la app, [ChatGPT en WhatsApp](/posts/chatgpt-en-whatsapp/) explica con qué números funciona en diciembre de 2026 y qué límites tiene.
 
 ## Preguntas frecuentes
 

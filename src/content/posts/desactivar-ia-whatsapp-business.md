@@ -25,7 +25,7 @@ Para desactivar la IA de WhatsApp Business, abre la app WhatsApp Business en el 
 
 ## Qué es Meta Business Agent y por qué te aparece
 
-Meta Business Agent es el servicio de inteligencia artificial de Meta para empresas: responde en tu nombre preguntas sobre horario, ubicación, productos, precios, descuentos, pagos y envíos, usando tu catálogo, sitio web, descripción, dirección y horario. En la app aparece en Herramientas como «Agente de IA» o «Tu agente de IA». No lo confundas con el **asistente para empresas de Meta AI**: aquel responde a tus clientes; este te ayuda a ti con tareas de tu negocio.
+Meta Business Agent es el servicio de inteligencia artificial de Meta para empresas: responde en tu nombre preguntas sobre horario, ubicación, productos, precios, descuentos, pagos y envíos, usando tu catálogo, sitio web, descripción, dirección y horario. En la app aparece en Herramientas como «Agente de IA» o «Tu agente de IA». No lo confundas con el **asistente para empresas de Meta AI**: aquel responde a tus clientes; este te ayuda a ti con tareas de tu negocio. Tampoco es [ChatGPT en WhatsApp](/posts/chatgpt-en-whatsapp/): ese es un contacto personal de OpenAI para hacerle preguntas, no un canal de atención al cliente.
 
 ¿Por qué aparece si no lo activaste?
 

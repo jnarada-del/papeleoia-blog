@@ -140,7 +140,7 @@ Dos consecuencias prácticas: los mensajes de la app siguen siendo gratuitos y l
 
 En junio de 2026 Meta presentó su propio agente de IA para negocios dentro de la app: responde preguntas sobre tu negocio, recomienda productos del catálogo, agenda citas y deja que tú decidas cuándo interviene una persona. Empezar es gratis y Meta ha dicho que en los próximos meses se accederá por planes de suscripción.
 
-Dos límites: no está en todos los países ni para todos los negocios —se abre de forma gradual y, si la opción no aparece en la pestaña de herramientas, se puede pedir la lista de espera— y no habla todos los idiomas, porque el idioma lo determina el número de teléfono. Si ya está disponible en tu mercado, probarlo es la vía más corta antes de montar n8n. Y si ya lo tienes conectado y quieres apagarlo, el paso a paso por nivel está en [cómo desactivar la IA de WhatsApp Business](/posts/desactivar-ia-whatsapp-business/).
+Dos límites: no está en todos los países ni para todos los negocios —se abre de forma gradual y, si la opción no aparece en la pestaña de herramientas, se puede pedir la lista de espera— y no habla todos los idiomas, porque el idioma lo determina el número de teléfono. Si ya está disponible en tu mercado, probarlo es la vía más corta antes de montar n8n. Y si ya lo tienes conectado y quieres apagarlo, el paso a paso por nivel está en [cómo desactivar la IA de WhatsApp Business](/posts/desactivar-ia-whatsapp-business/). Eso es distinto de [ChatGPT en WhatsApp](/posts/chatgpt-en-whatsapp/): el contacto 1-800-CHATGPT es un asistente personal de OpenAI, no un canal de atención al cliente.
 
 ## Preguntas frecuentes
 
