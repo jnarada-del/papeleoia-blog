@@ -183,7 +183,7 @@ Se puede empezar sin pagar nada: respuestas rápidas guardadas en la app del can
 
 ### ¿Puede la IA contestar sola por WhatsApp?
 
-Depende de la app, no del modelo. La app de WhatsApp Business con la que atiende la mayoría de negocios pequeños no responde con IA por sí sola: ofrece mensajes de bienvenida y de ausencia, respuestas rápidas y etiquetas, que ya ahorran mucho. Las respuestas automáticas con IA requieren la API de WhatsApp Business y, con ella, sus reglas y su coste por conversación. Lo detallamos en la guía de [WhatsApp Business con IA](/posts/automatizar-whatsapp-business-con-ia/). Y si Meta Business Agent ya se activó en tu cuenta y quieres pausarlo o quitarlo, el paso a paso está en [cómo desactivar la IA de WhatsApp Business](/posts/desactivar-ia-whatsapp-business/).
+Depende de la app, no del modelo. La app de WhatsApp Business con la que atiende la mayoría de negocios pequeños no responde con IA por sí sola: ofrece mensajes de bienvenida y de ausencia, respuestas rápidas y [etiquetas (ahora listas)](/posts/etiquetas-whatsapp-business/), que ya ahorran mucho. Las respuestas automáticas con IA requieren la API de WhatsApp Business y, con ella, sus reglas y su coste por conversación. Lo detallamos en la guía de [WhatsApp Business con IA](/posts/automatizar-whatsapp-business-con-ia/). Y si Meta Business Agent ya se activó en tu cuenta y quieres pausarlo o quitarlo, el paso a paso está en [cómo desactivar la IA de WhatsApp Business](/posts/desactivar-ia-whatsapp-business/).
 
 ### ¿Puedo usar ChatGPT para contestar a clientes reales?
 

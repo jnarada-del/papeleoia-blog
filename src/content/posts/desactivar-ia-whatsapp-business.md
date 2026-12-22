@@ -113,6 +113,8 @@ Conectar el agente no solo añade respuestas. La ayuda oficial enumera estos efe
 
 Hay un matiz entre dos páginas oficiales: la de Meta One dice que el mensaje de ausencia se pausa mientras la IA está activa y se reanuda cuando sale del chat; la página general dice que, para recuperar la bienvenida y la ausencia, hay que eliminar el agente. Si pausaste y tus avisos no vuelven, elimina el agente y vuelve a activarlos a mano.
 
+No confundas Meta Business Agent con los eventos automáticos de la app (las etiquetas que se ponen solas en pedidos y clientes potenciales): avisan de efectos parecidos sobre bienvenida, ausencia y dispositivos vinculados, pero son funciones distintas. Las dos rutas y la decisión de activarlos están en [etiquetas de WhatsApp Business, ahora Listas](/posts/etiquetas-whatsapp-business/).
+
 ## Cómo desactivarlo en la API de WhatsApp y en otros canales
 
 Si tu número está en la **plataforma de WhatsApp Business** (Cloud API), el interruptor está en **WhatsApp Manager → Meta Business Agent → el número → desactivar «Permitir que el agente de IA responda»**. Cada número tiene su control; si no tienes acceso a WhatsApp Manager, pídeselo a tu proveedor.

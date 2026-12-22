@@ -132,7 +132,7 @@ Antes de conectar nada a producción, comprueba: que el consentimiento existe y 
 
 Antes había que elegir entre el número en la app o el número en la API. Con la incorporación de coexistencia, un mismo número puede seguir en la app de WhatsApp Business y estar conectado a la Cloud API a la vez. Lo configura un proveedor (Solution Partner o Tech Provider) con el flujo de Embedded Signup; no se activa desde un panel de ajustes por tu cuenta.
 
-Los proveedores que lo implementan advierten, siguiendo la documentación de Meta, que se sincronizan los chats individuales de los últimos seis meses, que los grupos no se sincronizan, que las listas de difusión existentes pasan a solo lectura y que las herramientas de la app —catálogo, etiquetas, respuestas rápidas, mensajes de bienvenida y ausencia— no están disponibles del lado de la API.
+Los proveedores que lo implementan advierten, siguiendo la documentación de Meta, que se sincronizan los chats individuales de los últimos seis meses, que los grupos no se sincronizan, que las listas de difusión existentes pasan a solo lectura y que las herramientas de la app —catálogo, etiquetas, respuestas rápidas, mensajes de bienvenida y ausencia— no están disponibles del lado de la API. Si lo que buscas son esas etiquetas y ya no las encuentras, ahora se llaman listas: el paso a paso está en [etiquetas de WhatsApp Business, ahora Listas](/posts/etiquetas-whatsapp-business/).
 
 Dos consecuencias prácticas: los mensajes de la app siguen siendo gratuitos y los de la API siguen sus reglas y precios; y un mensaje enviado desde la app no abre ni extiende la ventana de 24 horas de la API.
 
