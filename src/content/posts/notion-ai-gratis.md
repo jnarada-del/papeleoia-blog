@@ -120,7 +120,7 @@ Tres detalles que conviene saber antes de pagar:
 - **Los créditos de Notion se compran aparte**, en versión mensual o anual. Si tu suscripción se factura por App Store o Google Play, no puedes comprar créditos extra: hay que cancelar, esperar a que venza y pasar la facturación a notion.com.
 - **No todo gasta créditos.** El Autocompletado de bases de datos y Notion Notetaker no reducen el saldo por ahora, y las acciones normales por la API o el MCP de Notion tampoco. Ejecutar el Agente o un Agente personalizado por una API o app conectada sí consume créditos de Notion.
 
-El sistema de créditos entró el 19 de octubre de 2026 para clientes nuevos y el 2 de noviembre de 2026 para los existentes. Los Agentes personalizados creados antes del 2 de noviembre siguen usando los créditos compartidos del espacio, según la ayuda oficial.
+El sistema de créditos entró el 19 de octubre de 2026 para clientes nuevos y el 2 de noviembre de 2026 para los existentes. Los Agentes personalizados creados antes del 2 de noviembre siguen usando los créditos compartidos del espacio, según la ayuda oficial. Si lo que buscas es cómo funcionan esos agentes, sus activadores y permisos, [agentes de Notion](/posts/agentes-de-notion/) lo explica paso a paso.
 
 ![Ilustración de créditos separados: dos recipientes, uno con fichas azul índigo y otro con fichas coral, conectados a un embudo central y a un frasco aparte.](/images/post-notion-ai-creditos.jpg)
 

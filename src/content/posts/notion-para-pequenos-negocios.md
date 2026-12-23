@@ -231,7 +231,7 @@ Si ya tienes claro qué clientes, proyectos y tareas llevas esta semana, tienes 
 
 Si entre las bases del negocio está el control de stock, [inventario en Notion](/posts/inventario-en-notion/) explica cómo montarlo con dos bases, un rollup y sus límites reales.
 
-Y si en algún momento aparece el aviso de que te has quedado sin bloques, antes de pagar conviene saber qué estás comprando: [Notion gratis vs de pago](/posts/notion-gratis-vs-pago/) compara los límites reales del plan gratuito con lo que añaden Plus y Business. Si lo que te tienta es la IA de Notion, [Notion AI gratis](/posts/notion-ai-gratis/) aclara qué incluye la prueba y cuándo hay que pasar a Business.
+Y si en algún momento aparece el aviso de que te has quedado sin bloques, antes de pagar conviene saber qué estás comprando: [Notion gratis vs de pago](/posts/notion-gratis-vs-pago/) compara los límites reales del plan gratuito con lo que añaden Plus y Business. Si lo que te tienta es la IA de Notion, [Notion AI gratis](/posts/notion-ai-gratis/) aclara qué incluye la prueba y cuándo hay que pasar a Business. Y si ya tienes Business y quieres que algo vigile tus bases solo, [agentes de Notion](/posts/agentes-de-notion/) explica cómo crear un Agente personalizado con permisos y límites de crédito.
 
 ---
 
