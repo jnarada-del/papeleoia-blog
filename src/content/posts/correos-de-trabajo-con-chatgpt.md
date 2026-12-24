@@ -199,6 +199,8 @@ Si además exportas tablas o listas desde esos correos a una hoja de cálculo, e
 
 Cuando el correo lleva un documento adjunto para un cliente de otro país, el paso previo es traducirlo sin que se muevan las tablas ni las cifras: [traducir un documento con IA sin perder el formato](/posts/traducir-documento-con-ia/) reúne las rutas y las comprobaciones antes de enviarlo.
 
+Si tu cuenta es de Gmail, la alternativa integrada es [Gemini en Gmail](/posts/gemini-en-gmail/): repasa qué funciones son gratis en español, cómo se activan en España y cómo se apagan.
+
 ---
 
 *Prompts y recomendaciones revisados en diciembre de 2026. Los modelos cambian su comportamiento entre versiones: prueba los prompts con un correo real antes de usarlos en un envío importante.*
