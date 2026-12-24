@@ -80,7 +80,7 @@ Según la página de ayuda de Gemini Apps consultada el 24 de diciembre de 2026,
   </tbody>
 </table>
 
-Además, la ayuda insiste en que la conexión y los cuadernos de empresa solo están disponibles en la aplicación web, en `gemini.google.com`. El boletín de Google Small Business del 6 de agosto de 2026, en cambio, la daba por disponible «en todo el mundo, en escritorio y móvil» y gratis en todas las cuentas de Gemini. Esa discrepancia no está resuelta en la documentación.
+Además, la ayuda insiste en que la conexión y los cuadernos de empresa solo están disponibles en la aplicación web, en `gemini.google.com`. El boletín de Google Small Business del 6 de agosto de 2026, en cambio, la daba por disponible «en todo el mundo, en escritorio y celular» y gratis en todas las cuentas de Gemini. Esa discrepancia no está resuelta en la documentación.
 
 ## Cómo conectarlo paso a paso
 
@@ -128,7 +128,7 @@ Otros ejemplos útiles, basados en los que propone el boletín de Google:
   <tbody>
     <tr><td>10 de junio</td><td>Conexión anunciada</td><td>Gemini puede leer y editar tu Perfil de Empresa; llegan los cuadernos de negocio</td></tr>
     <tr><td>1 de julio</td><td>Blog de Google (es-419)</td><td>Despliegue mundial «excluyendo el EEE y el Reino Unido»</td></tr>
-    <tr><td>6 de agosto</td><td>Boletín de Google Small Business</td><td>Disponible en escritorio y móvil, gratis en todas las cuentas de Gemini; la etiqueta funciona con varios negocios; el límite de un solo perfil queda para el cuaderno</td></tr>
+    <tr><td>6 de agosto</td><td>Boletín de Google Small Business</td><td>Disponible en escritorio y celular, gratis en todas las cuentas de Gemini; la etiqueta funciona con varios negocios; el límite de un solo perfil queda para el cuaderno</td></tr>
     <tr><td>13 de octubre</td><td>Ayuda de Gemini</td><td>Una copia archivada deja de excluir el EEE y el Reino Unido y de limitar a 12 idiomas</td></tr>
     <tr><td>20 de octubre</td><td>Centro para negocios en Gemini</td><td>Conecta Perfil de Empresa, Google Ads, Workspace y apps como Canva, Shopify, Wix, Zoho o Xero; estilos de marca y análisis financiero</td></tr>
     <tr><td>5 de noviembre</td><td>Boletín del mes</td><td>Acceso con Workspace en despliegue (el administrador debe activar Gemini); fotos y videos por chat; botón «Mensaje» junto a «Llamar» en Google Maps</td></tr>
@@ -149,7 +149,7 @@ Al revisar la ayuda, los boletines y el blog de Google el 24 de diciembre de 202
     <tr><td>Cuentas de Workspace</td><td>La ayuda de Gemini: solo cuenta personal; con cuenta de trabajo o centro educativo no está disponible «por ahora»</td><td>Boletín del 5 de noviembre: el acceso con Workspace está en despliegue; el administrador debe activar Gemini en Admin Console</td></tr>
     <tr><td>Varios perfiles</td><td>La ayuda: propietario o administrador de un solo perfil verificado; no disponible con acceso a más de uno</td><td>Boletín del 6 de agosto: la etiqueta funciona aunque la cuenta gestione varios negocios; el requisito de uno solo es para el cuaderno</td></tr>
     <tr><td>España, EEE y Reino Unido</td><td>Blog del 1 de julio: excluidos el EEE y el Reino Unido. Ayuda del 13 de octubre: también</td><td>Ayuda actual: «disponibles donde se admita la aplicación web Gemini», sin exclusión; el anuncio del 20 de octubre es global</td></tr>
-    <tr><td>App del celular</td><td>La ayuda: solo en la aplicación web, en gemini.google.com</td><td>Boletín del 6 de agosto: disponible en escritorio y móvil; la ayuda general de cuadernos también nombra la app móvil</td></tr>
+    <tr><td>App del celular</td><td>La ayuda: solo en la aplicación web, en gemini.google.com</td><td>Boletín del 6 de agosto: disponible en escritorio y celular; la ayuda general de cuadernos también nombra la app del celular</td></tr>
     <tr><td>¿Publica o solo redacta?</td><td>Boletín del 6 de agosto: Gemini solo genera borradores y actualizaciones sugeridas, nada se publica sin tu revisión</td><td>La ayuda: en publicaciones puede «crear, programar, publicar o eliminar»</td></tr>
     <tr><td>Fotos y videos</td><td>Boletín del 5 de noviembre: subida por chat desde el dispositivo o Google Photos</td><td>La ayuda: subir fotos nuevas con una URL pública</td></tr>
   </tbody>
