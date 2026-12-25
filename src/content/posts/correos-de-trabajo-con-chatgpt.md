@@ -201,6 +201,8 @@ Cuando el correo lleva un documento adjunto para un cliente de otro país, el pa
 
 Si tu cuenta es de Gmail, la alternativa integrada es [Gemini en Gmail](/posts/gemini-en-gmail/): repasa qué funciones son gratis en español, cómo se activan en España y cómo se apagan.
 
+Si además quieres que ChatGPT vigile un buzón de Gmail o resuma los correos nuevos a una hora fija, [ChatGPT tareas programadas](/posts/chatgpt-tareas-programadas/) cubre los disparadores por evento y sus límites.
+
 ---
 
 *Prompts y recomendaciones revisados en diciembre de 2026. Los modelos cambian su comportamiento entre versiones: prueba los prompts con un correo real antes de usarlos en un envío importante.*

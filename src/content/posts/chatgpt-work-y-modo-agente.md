@@ -185,6 +185,8 @@ Sí. Abre un chat nuevo y elige Temporal o Chat temporal. Antes de escribir, com
 
 Vuelve a abrir el chat: puede que necesite una respuesta, un inicio de sesión o tu aprobación. Si el navegador en la nube pide entrar, toma el control y escribe tus credenciales tú. Antes de reintentar tras pulsar Detener, comprueba si el archivo se guardó o el mensaje se envió.
 
+Si quieres que Work ejecute algo sin que abras el chat, [ChatGPT tareas programadas](/posts/chatgpt-tareas-programadas/) reúne la página Programadas, los límites por plan y los disparadores de Gmail, Slack y GitHub.
+
 ---
 
 *Última verificación: diciembre de 2026. Funciones, modelos y cuotas de ChatGPT cambian con frecuencia; confirma los valores vigentes en Configuración → Uso y en la ayuda oficial de OpenAI antes de planificar trabajo con estas herramientas.*

@@ -216,4 +216,6 @@ Si tu tarea repetida termina en un entregable (diapositivas, informe, archivo) y
 
 Para las piezas que ya tienes medio resueltas, estas guías ahorran el trabajo de empezar de cero: el [informe mensual de ventas con IA](/posts/informe-mensual-de-ventas-con-ia/) si tu tarea larga es el informe, los [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/) si lo que repites es escribir, y las [automatizaciones en Notion](/posts/automatizaciones-en-notion/) si tu registro vive en una base de datos y no en una hoja.
 
+Si la tarea repetida solo necesita ejecutarse cada cierto tiempo y avisarte, [ChatGPT tareas programadas](/posts/chatgpt-tareas-programadas/) explica cómo crearla sin montar un flujo aparte.
+
 *Última verificación: diciembre de 2026.*
