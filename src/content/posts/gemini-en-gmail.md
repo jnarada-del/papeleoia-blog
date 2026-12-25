@@ -238,6 +238,6 @@ En planes de empresa, Google afirma que el contenido de Workspace no se revisa p
 **¿La IA envía correos sola?**
 No. «Ayúdame a escribir» inserta texto en tu borrador y las respuestas sugeridas se envían solo cuando haces clic en Enviar. En el panel y en AI Inbox, el agente deja un borrador o pide aprobación antes de enviar o cambiar algo.
 
-Si lo que buscas es redactar correos con ChatGPT, [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/) tiene prompts y una lista de verificación. Para las otras dos apps de Google con Gemini, [Gemini en Google Sheets](/posts/gemini-en-google-sheets/) explica la función AI y [Gemini Notebook](/posts/gemini-notebook-limites/) sus límites. Y si lo siguiente es sacar el acta de una reunión, [acta de reunión con IA](/posts/acta-de-reunion-con-ia/) da el paso a paso.
+Si lo que buscas es redactar correos con ChatGPT, [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/) tiene prompts y una lista de verificación. Para las otras dos apps de Google con Gemini, [Gemini en Google Sheets](/posts/gemini-en-google-sheets/) explica la función AI y [Gemini Notebook](/posts/gemini-notebook-limites/) sus límites. Y si lo siguiente es sacar el acta de una reunión, [acta de reunión con IA](/posts/acta-de-reunion-con-ia/) da el paso a paso. Para escribir o editar dentro del documento, [Gemini en Google Docs](/posts/gemini-en-google-docs/) repasa planes, activación y habilidades.
 
 *Última verificación: 24 de diciembre de 2026.*
