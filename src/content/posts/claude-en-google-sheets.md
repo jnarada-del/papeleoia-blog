@@ -124,6 +124,8 @@ La ayuda oficial lista estos límites; varios son deliberados, porque levantarlo
   </tbody>
 </table>
 
+![Ilustración de los límites: una hoja de cálculo vacía rodeada por un candado, un escudo, una lupa, un reloj de arena y un interruptor.](/images/post-claude-sheets-limites.jpg)
+
 ## Claude Sheets: la hoja gratis dentro de Claude (desde el 17 de diciembre)
 
 Claude Sheets es otra cosa: una hoja que se crea y edita dentro de Claude, en la pestaña Artefactos, y que Claude, tú y tu equipo tocan en las mismas celdas. Salió de la beta el 17 de diciembre de 2026 y está en todos los planes, incluido Gratis; se está implementando. En Team viene activada; en Enterprise, por defecto el 6 de enero de 2027 salvo que un propietario elija «Mantener desactivado» en Configuración de la organización > Artefactos (desde el 18 de diciembre). No está en organizaciones con CMEK, retención cero de toda la organización ni listas para HIPAA.
