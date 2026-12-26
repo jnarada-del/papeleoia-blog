@@ -206,7 +206,7 @@ Al comparar ayuda, blog y documentación aparecen cinco diferencias:
     <tr><td>Planes de Claude Sheets</td><td>Blog del 10 de noviembre, nota del 17 de diciembre: todos los planes, incluido Gratis</td><td>El cuerpo del mismo artículo: disponibles «en todos los planes de pago»</td></tr>
     <tr><td>Retención</td><td>Ayuda: entradas y salidas se eliminan dentro de 30 días</td><td>Documentación: los adjuntos caducan a los 28 días; la retención depende del plan y los ajustes de retención de chats de Claude no se aplican a la extensión</td></tr>
     <tr><td>Edición en vivo desde el chat</td><td>Ayuda de conectores (19 de diciembre): Gmail, Calendar y Drive están para todos los usuarios; no aclara el plan de la edición en vivo</td><td>Blog del 6 de octubre: la beta de Claude para Google Workspace y los conectores de edición se anuncian «en todos los planes de pago»</td></tr>
-    <tr><td>Nombre «Claude for Sheets»</td><td>Guías en español siguen describiendo `=CLAUDE()`</td><td>La ayuda actual llama «Claude Sheets» a la hoja dentro de Claude; la extensión antigua ya no aparece</td></tr>
+    <tr><td>Nombre «Claude for Sheets»</td><td>Guías en español siguen describiendo <code>=CLAUDE()</code></td><td>La ayuda actual llama «Claude Sheets» a la hoja dentro de Claude; la extensión antigua ya no aparece</td></tr>
   </tbody>
 </table>
 
