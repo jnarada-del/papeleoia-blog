@@ -106,10 +106,10 @@ Respuesta corta: con filtros de Gmail si te basta una regla fija, o con un Agent
 Para montar el agente:
 
 1. Entra a `Agentes` en la barra lateral y crea uno nuevo (`+ Nuevo agente`).
-2. En su configuración, ve a `Herramientas y acceso` → `+ Agregar conexión` → `Mail` → `Conectar`.
+2. En su configuración, ve a <code>Herramientas y acceso</code> → `+ Agregar conexión` → `Mail` → `Conectar`.
 3. Elige la bandeja o las bandejas a las que tendrá acceso.
 4. Concede solo los permisos necesarios: `Modificar bandeja de entrada`, `Borrador` y `Envío`.
-5. Activa `Requerir confirmación` para que apruebes cada acción antes de que se ejecute.
+5. Activa <code>Requerir confirmación</code> para que apruebes cada acción antes de que se ejecute.
 6. Añade un activador en `Activadores` → `+ Agregar activador` → `Mail`, y prueba con una etiqueta pequeña antes de soltarlo sobre toda la bandeja.
 
 Los activadores de correo disponibles son cuatro: correo nuevo recibido, correo nuevo enviado, recibido o enviado, y etiqueta aplicada. Cada uno se puede filtrar por remitente, destinatario, asunto, cuerpo o dominio.
@@ -123,7 +123,7 @@ Los activadores de correo disponibles son cuatro: correo nuevo recibido, correo 
     <tr><td>Archivar, papelera, estrella o bandera</td><td>Limpia y marca correos</td><td>Empieza con una etiqueta de prueba</td></tr>
     <tr><td>Etiquetas o categorías</td><td>Crea, aplica o quita etiquetas</td><td>Asigna un sistema de nombres claro</td></tr>
     <tr><td>Cancelar suscripción y bloquear remitentes</td><td>Saca listas y remitentes no deseados</td><td>No bloquees dominios de clientes por error</td></tr>
-    <tr><td>Escribir y enviar</td><td>Redacta nuevos correos o respuestas y los envía desde tu cuenta</td><td>Deja `Requerir confirmación` activado</td></tr>
+    <tr><td>Escribir y enviar</td><td>Redacta nuevos correos o respuestas y los envía desde tu cuenta</td><td>Deja <code>Requerir confirmación</code> activado</td></tr>
     <tr><td>Administrar filtros</td><td>Lista y crea filtros conversando con el agente</td><td>Revisa el filtro resultante en Gmail</td></tr>
   </tbody>
 </table>
@@ -183,9 +183,9 @@ El cierre dejó frases antiguas en la ayuda oficial. Antes de seguir un tutorial
   </thead>
   <tbody>
     <tr><td>Ayuda «Conectar correos a los agentes personalizados»</td><td>«Las conexiones de Mail funcionan con Gmail, Notion Mail u Outlook» y una tabla de «Acciones solo de Notion Mail»</td><td>Notion Mail dejó de existir el 22 de septiembre de 2026; esas tres acciones ya no tienen app que las soporte</td></tr>
-    <tr><td>Guía «Gestiona tu bandeja de entrada y tu calendario… con los agentes personalizados»</td><td>Proveedores de correo: «Gmail, iCloud o Notion Mail»</td><td>La lista no coincide con la página de ayuda, que nombra Outlook en lugar de iCloud; confirma en `Herramientas y acceso` qué opción te aparece</td></tr>
+    <tr><td>Guía «Gestiona tu bandeja de entrada y tu calendario… con los agentes personalizados»</td><td>Proveedores de correo: «Gmail, iCloud o Notion Mail»</td><td>La lista no coincide con la página de ayuda, que nombra Outlook en lugar de iCloud; confirma en <code>Herramientas y acceso</code> qué opción te aparece</td></tr>
     <tr><td>Ayuda «Gestiona la configuración de Mail y Calendar»</td><td>«Si usas Notion Mail o Notion Calendar… se sincronizan en las tres apps» y menciona sincronizar hilos de correo en una base de datos</td><td>Notion Mail ya no está y la página de precios actual solo incluye Notion Calendar (una copia archivada del 24 de junio de 2026 sí listaba Notion Mail en el plan Gratuito)</td></tr>
-    <tr><td>URL de «Conexión de la IA para Gmail personal»</td><td>La dirección es `notion.com/es/help/notion-mail-ai-connector`</td><td>El conector personal sí existe y funciona en cualquier plan; el nombre de la URL quedó del producto anterior</td></tr>
+    <tr><td>URL de «Conexión de la IA para Gmail personal»</td><td>La dirección es <code>notion.com/es/help/notion-mail-ai-connector</code></td><td>El conector personal sí existe y funciona en cualquier plan; el nombre de la URL quedó del producto anterior</td></tr>
     <tr><td>Notas de la versión Notion 3.2 (20 de enero de 2026)</td><td>«Multi-account on Notion Mail» y correo a páginas de Notion</td><td>Quedó superado por el cierre del 22 de septiembre de 2026</td></tr>
   </tbody>
 </table>
@@ -196,7 +196,7 @@ También circulan guías de terceros que aseguran que el conector de Gmail exige
 
 - **Cuando necesitas un archivo íntegro por obligación legal o de cumplimiento.** Un agente no garantiza el registro completo; los equipos regulados ya tenían que salir de Notion Mail el 30 de junio de 2026.
 - **Cuando necesitas leer adjuntos.** Las conexiones de Gmail y Outlook no leen archivos adjuntos, según la ayuda oficial.
-- **Cuando envías correos sensibles.** Deja `Requerir confirmación` activado y revisa cada borrador; recuerda que quien tenga acceso al agente verá la bandeja conectada.
+- **Cuando envías correos sensibles.** Deja <code>Requerir confirmación</code> activado y revisa cada borrador; recuerda que quien tenga acceso al agente verá la bandeja conectada.
 - **Cuando solo quieres buscar en tu correo.** El conector personal es suficiente y no gasta créditos de agente.
 - **Cuando el volumen es alto.** Los agentes gastan créditos Select; pruébalo una semana antes de delegar toda la bandeja.
 
@@ -208,7 +208,7 @@ También circulan guías de terceros que aseguran que el conector de Gmail exige
 - Convierte tus instrucciones de etiquetado automático en filtros de Gmail o en un Agente personalizado.
 - Conecta tu Gmail personal en `Configuración` → `IA de Notion` → `+` junto a Gmail.
 - Prueba con tres preguntas y acota la búsqueda a `Gmail` en `Todas las fuentes`.
-- Si usas un Agente personalizado, activa `Requerir confirmación` para envío y borradores.
+- Si usas un Agente personalizado, activa <code>Requerir confirmación</code> para envío y borradores.
 - Revisa quién tiene acceso al agente antes de compartirlo.
 
 ## Preguntas frecuentes
