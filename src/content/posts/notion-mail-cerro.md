@@ -240,7 +240,7 @@ Sí. El conector personal funciona en cualquier plan y el de organización pide 
 
 ### ¿Notion Calendar también cerró?
 
-No. Notion Calendar sigue disponible y aparece incluido en el plan Gratuito de la página de precios consultada el 26 de diciembre de 2026.
+No. Notion Calendar sigue disponible y aparece incluido en el plan Gratuito de la página de precios consultada el 26 de diciembre de 2026. [Esta guía de Notion Calendar](/posts/notion-calendar/) repasa cómo conectarlo, sus límites y las diferencias entre páginas oficiales.
 
 ### ¿Hay un sustituto oficial de Notion Mail?
 
