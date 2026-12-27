@@ -74,7 +74,7 @@ El error más común es pensar que la lista que organiza chats y la lista de dif
 
 **Difusiones comerciales:** antes se llamaban mensajes de marketing y hoy aparecen con ese nombre en algunos países. Solo existen en la app WhatsApp Business, no están en todos los países y Meta revisa cada envío antes de que salga; el procesamiento puede tardar hasta tres horas. Se paga por cada mensaje entregado dentro de los cinco días posteriores al envío, con un precio que depende del país de cada destinatario; la app muestra el costo y los impuestos antes de pagar y devuelve lo de los mensajes no entregados.
 
-Para comparar la app con la plataforma (API) y ver qué es gratis y qué cobra Meta, consulta [automatizar WhatsApp Business con IA](/posts/automatizar-whatsapp-business-con-ia/).
+Para comparar la app con la plataforma (API) y ver qué es gratis y qué cobra Meta, consulta [automatizar WhatsApp Business con IA](/posts/automatizar-whatsapp-business-con-ia/). Y si lo que buscas es el nombre de usuario de tu empresa, que se reserva aparte, el paso a paso está en [nombre de usuario de WhatsApp Business](/posts/nombre-de-usuario-whatsapp-business/).
 
 ![Bocadillos de chat que avanzan por un camino y caen en cajas de colores: así ordenan las listas los chats de WhatsApp Business.](/images/post-etiquetas-whatsapp-listas.jpg)
 

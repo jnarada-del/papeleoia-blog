@@ -36,7 +36,7 @@ Claude en Google Sheets es Claude trabajando sobre la hoja abierta: lee celdas, 
   </tbody>
 </table>
 
-Si llegaste buscando «Claude for Sheets» y `=CLAUDE()`, eso es una extensión antigua de Anthropic que ya no aparece en el Marketplace: lo aclaro abajo.
+Si llegaste buscando «Claude for Sheets» y `=CLAUDE()`, es una extensión antigua de Anthropic que ya no aparece en el Marketplace.
 
 ## ¿Claude en Google Sheets es gratis? Qué incluye cada plan
 
@@ -52,7 +52,7 @@ No en la extensión. La página de planes (26 de diciembre de 2026) marca «Clau
     <tr><td>Max</td><td>Sí</td><td>Sí</td><td>Sí</td></tr>
     <tr><td>Ultra</td><td>Sí</td><td>Sí</td><td>Sí</td></tr>
     <tr><td>Team</td><td>Sí</td><td>Sí (activado por defecto)</td><td>Sí</td></tr>
-    <tr><td>Enterprise</td><td>Sí</td><td>Sí (por defecto el 6 de enero de 2027 en la mayoría de organizaciones; no en CMEK, ZDR ni HIPAA)</td><td>Sí</td></tr>
+    <tr><td>Enterprise</td><td>Sí</td><td>Sí (por defecto el 6 de enero de 2027 en la mayoría de organizaciones; desactivado por defecto con CMEK o ZDR de toda la organización y no disponible en HIPAA-ready)</td><td>Sí</td></tr>
   </tbody>
 </table>
 
@@ -88,11 +88,11 @@ Claude funciona mejor cuando le dices el resultado que quieres y lo dejas decidi
   </tbody>
 </table>
 
-También puedes preguntar sin editar nada («¿Qué cambió entre las pestañas Q2 y Q3?») o pedir varios pasos: ordenar, filtrar, formato condicional, fórmulas, tablas dinámicas y gráficos nativos. El anuncio del 6 de octubre de 2026 añade que, para limpiezas o cruces, Claude puede llevar un rango a Python y devolverlo a la hoja. La fórmula que se rellena hacia abajo en cientos de filas es otra cosa: la vemos con `=CLAUDE()` más abajo.
+También puedes preguntar sin editar nada («¿Qué cambió entre las pestañas Q2 y Q3?») o pedir varios pasos: ordenar, filtrar, formato condicional, fórmulas, tablas dinámicas y gráficos nativos. El anuncio del 6 de octubre de 2026 añade que Claude puede llevar un rango a Python y devolverlo a la hoja. La fórmula que se rellena hacia abajo es otra cosa: `=CLAUDE()` está más abajo.
 
 ## Cómo trabaja Claude sobre la hoja abierta (y el permiso que debes mirar)
 
-Claude lee las partes relevantes del archivo abierto y tu selección; no ve tu correo, tu calendario ni otros archivos de Drive salvo lo que aporten los conectores. Excepción: si tú o tu administrador otorgan el permiso de Sheets para gráficos nativos, Claude puede leer, cambiar y eliminar cualquier hoja que puedas abrir desde las tres aplicaciones. Revísalo cuando Google lo pida.
+Claude lee las partes relevantes del archivo abierto y tu selección; no ve tu correo, tu calendario ni otros archivos de Drive salvo lo que aporten los conectores. Con el permiso de Sheets para gráficos nativos, puede leer, cambiar y eliminar cualquier hoja que puedas abrir desde las tres apps; revísalo cuando Google lo pida.
 
 Las ediciones se hacen en el lugar y quedan en Archivo > Historial de versiones bajo tu nombre. Para deshacer, usa Deshacer o restaura una versión anterior (eso borra también lo tuyo posterior).
 
@@ -113,10 +113,10 @@ La ayuda oficial lista estos límites; varios son deliberados, porque levantarlo
   </thead>
   <tbody>
     <tr><td>Solo archivos nativos de Google Sheets; un .xlsx abierto en Drive no funciona</td><td>Archivo &gt; Guardar como Google Sheets y abre Claude en la copia</td></tr>
-    <tr><td>Solo Chrome, Edge o Safari; Firefox carga la barra lateral pero las acciones no se completan</td><td>Cambia de navegador o desactiva la protección de seguimiento estricta</td></tr>
+    <tr><td>Solo Chrome, Edge o Safari (la ayuda indica que Firefox no es compatible en esta beta)</td><td>Usa Chrome, Edge o Safari</td></tr>
     <tr><td>Una operación larga se corta a los 6 minutos</td><td>Divide por pestañas o en tandas de diez filas</td></tr>
     <tr><td>Las pestañas conectadas de Sheets (BigQuery en vivo) no se leen ni se editan</td><td>Datos &gt; Conectores de datos &gt; Extraer a una pestaña normal</td></tr>
-    <tr><td>No abre, crea ni copia otros archivos de Drive; no exporta a PDF ni descarga</td><td>Descarga desde Archivo &gt; Descargar en Google Sheets</td></tr>
+    <tr><td>No abre, crea ni copia otros tipos de archivos de Drive; con el permiso de Sheets para gráficos nativos sí puede crear hojas de cálculo y leer, cambiar o eliminar cualquier hoja que puedas abrir. Tampoco exporta a PDF ni descarga</td><td>Descarga desde Archivo &gt; Descargar en Google Sheets</td></tr>
     <tr><td>Si cierras la barra lateral, se detiene la tarea</td><td>Déjala abierta hasta que termine</td></tr>
     <tr><td>No crea disparadores, menús personalizados ni actualizaciones programadas</td><td>Usa la apertura automática que actives y las acciones desde la hoja</td></tr>
     <tr><td>«Trabajar entre aplicaciones» (Excel, Word, PowerPoint) no existe en Workspace</td><td>Es una función de Microsoft 365</td></tr>
@@ -128,7 +128,7 @@ La ayuda oficial lista estos límites; varios son deliberados, porque levantarlo
 
 ## Claude Sheets: la hoja gratis dentro de Claude (desde el 17 de diciembre)
 
-Claude Sheets es otra cosa: una hoja que se crea y edita dentro de Claude, en la pestaña Artefactos, y que Claude, tú y tu equipo tocan en las mismas celdas. Salió de la beta el 17 de diciembre de 2026 y está en todos los planes, incluido Gratis; se está implementando. En Team viene activada; en Enterprise, por defecto el 6 de enero de 2027 salvo que un propietario elija «Mantener desactivado» en Configuración de la organización > Artefactos (desde el 18 de diciembre). No está en organizaciones con CMEK, retención cero de toda la organización ni listas para HIPAA.
+Claude Sheets es otra cosa: una hoja que se crea y edita dentro de Claude, en la pestaña Artefactos, y que Claude, tú y tu equipo tocan en las mismas celdas. Salió de la beta el 17 de diciembre de 2026 y está en todos los planes, incluido Gratis; se está implementando. En Team viene activada; en Enterprise, por defecto el 6 de enero de 2027 salvo que un propietario elija «Mantener desactivado» en Configuración de la organización > Artefactos (desde el 18 de diciembre). En organizaciones con CMEK o retención cero (ZDR) de toda la organización queda desactivada por defecto, y no está disponible en HIPAA-ready; son reglas de Claude Sheets, distintas de los permisos y la retención de la barra lateral de Workspace.
 
 Se crea desde un chat («Crea un rastreador de campañas con propietarios, fechas y estado») o en Artefactos > Nuevo > Hojas. Admite más de 350 funciones, pestañas, formato condicional, listas desplegables, casillas, gráficos, tablas dinámicas y vistas de filtro; cada edición se resalta al caer. También puedes escribir «=» y describir la fórmula, pedir «Corregir con Claude» en una celda con error o marcar «Enviar a Claude» en un comentario. Cuenta para los límites de tu plan.
 
@@ -167,7 +167,7 @@ Los permisos de uso compartido de Google se aplican tal cual. En Team y Enterpri
     <tr><td>«Tu administrador no permite esta aplicación»</td><td>El administrador bloquea aplicaciones de Marketplace</td><td>Pide que añada Claude a la lista de permitidos o lo instale como administrador</td></tr>
     <tr><td>No aparece y tu cuenta es Gratis</td><td>La extensión pide un plan de pago</td><td>Prueba Claude Sheets o sube el archivo a un chat</td></tr>
     <tr><td>«Claude para Google Workspace necesita una cuenta de Claude»</td><td>Antes iniciaste sesión con clave de API, Bedrock, Vertex AI o una pasarela</td><td>Inicia sesión con tu cuenta de Claude: la extensión de Google solo admite ese camino</td></tr>
-    <tr><td>La barra lateral abre pero no pasa nada</td><td>Firefox o protección de seguimiento estricta</td><td>Usa Chrome, Edge o Safari y recarga</td></tr>
+    <tr><td>La barra lateral abre pero no pasa nada</td><td>Navegador no compatible: la ayuda pide Chrome, Edge o Safari</td><td>Usa Chrome, Edge o Safari y recarga</td></tr>
     <tr><td>No lee ni cambia el archivo; todo falla</td><td>El navegador está conectado a más de una cuenta de Google</td><td>Abre la hoja en un perfil con una sola cuenta y reabre Claude</td></tr>
     <tr><td>«El script del complemento Claude de este documento está desactualizado»</td><td>Google sirve una versión anterior de la extensión</td><td>Recarga y reabre; si sigue, espera unos minutos</td></tr>
     <tr><td>«Se excedió el tiempo máximo de ejecución»</td><td>Pasó el tope de 6 minutos</td><td>Pide que continúe o divide la tarea por pestaña</td></tr>
@@ -179,7 +179,7 @@ Si tu conversación desaparece, el historial vive en el navegador, por archivo: 
 
 ## ¿Se pueden usar las funciones =CLAUDE() de la extensión antigua?
 
-Si llegaste buscando «Claude for Sheets» y las funciones `=CLAUDE()` o `=CLAUDEMESSAGES()`, eso era otra extensión, de Anthropic (2023): se pegaba una clave de API de Claude Console y cada llamada se facturaba aparte. Las guías de terceros que la comprobaron el 4 de diciembre de 2026 señalan que su ficha del Marketplace ya no carga y que la ayuda de Anthropic devuelve error; la ayuda actual ya no la menciona. Hay complementos de terceros, como GPT for Sheets, con `=CLAUDE()` y tu clave de API en planes de pago.
+Si llegaste buscando «Claude for Sheets» y las funciones `=CLAUDE()` o `=CLAUDEMESSAGES()`, eso era otra extensión, de Anthropic (2023): se pegaba una clave de API de Claude Console y cada llamada se facturaba aparte. Su ficha del Marketplace ya no carga y la ayuda actual ya no la menciona (comprobado el 4 de diciembre de 2026). Hay complementos de terceros, como GPT for Sheets, con `=CLAUDE()` y tu clave de API en planes de pago.
 
 Si tu hoja tiene fórmulas antiguas, usa Claude para Google Workspace o Claude Sheets. Y no pegues claves de API en una hoja compartida: cualquiera con acceso puede gastar tu cuenta.
 
@@ -191,7 +191,7 @@ La ayuda dice que las entradas y salidas se eliminan dentro de 30 días; la pág
 
 En Enterprise hay API de Cumplimiento, CMEK y auditoría OpenTelemetry. En esta beta no hay inferencia de terceros (Bedrock, Vertex AI, Foundry o pasarela): pide iniciar sesión con una cuenta de Claude. Tampoco hay retención cero ni cobertura HIPAA.
 
-Los archivos pueden traer instrucciones ocultas en texto blanco. Claude trata el contenido como datos y etiqueta lo oculto, pero revisa sus propuestas, sobre todo en archivos de fuera.
+Los archivos pueden traer instrucciones ocultas en texto blanco; Claude las trata como datos, pero revisa sus propuestas, sobre todo en archivos de fuera.
 
 ## Páginas oficiales que no dicen lo mismo (diciembre de 2026)
 
@@ -248,10 +248,10 @@ Claude Sheets es una hoja dentro de Claude, en la pestaña Artefactos; Claude pa
 No: solo abre archivos nativos de Docs, Sheets y Slides. Para Excel está Claude para Excel, desde Microsoft AppSource.
 
 **¿Puede ver otras hojas de mi Drive?**
-Solo si tú o tu administrador dan el permiso de Sheets para gráficos nativos: permite leer, cambiar y eliminar cualquier hoja que puedas abrir. Sin él, solo ve el archivo abierto.
+Solo con el permiso de Sheets para gráficos nativos, que permite leer, cambiar y eliminar cualquier hoja que puedas abrir. Sin él, solo ve el archivo abierto.
 
 **¿Se puede usar en Firefox?**
-No en esta beta: la barra lateral carga, pero las acciones no se completan. Usa Chrome, Edge o Safari.
+No en esta beta: la ayuda oficial solo admite Chrome, Edge o Safari. Usa uno de esos navegadores.
 
 **¿Las funciones =CLAUDE() ya no existen?**
 La extensión antigua de Anthropic ya no aparece en el Marketplace según las comprobaciones de diciembre de 2026; hay complementos de terceros con ese nombre de función y tu clave de API.

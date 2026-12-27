@@ -145,11 +145,12 @@ Si pide precios, redacta una respuesta breve y déjala como borrador para mi rev
 
 Respuesta corta: las bases de datos sincronizadas siguen en tu espacio, pero congeladas. Conservan los correos ya sincronizados, sus vistas y sus filtros, aunque desde el 22 de septiembre de 2026 no entra ningún correo nuevo. Notion no ha publicado una herramienta oficial que haga lo mismo; su ayuda propone un Agente personalizado con acceso a Gmail que cree o actualice páginas según reglas.
 
-Si quieres recuperar ese flujo, hay tres caminos y ninguno es idéntico a lo anterior:
+Si quieres recuperar ese flujo, hay dos caminos y ninguno es idéntico a lo anterior:
 
 - **Un Agente personalizado que cree páginas.** Le das acceso a Gmail y a la base de datos, y le pides que añada una página con remitente, fecha y resumen por cada correo que cumpla una condición. Es lo que Notion sugiere para el etiquetado automático.
-- **Reenviar correos concretos.** Con un filtro de Gmail puedes reenviar solo ciertos correos a una dirección que crea páginas en tu base. Sirve para facturas o clientes puntuales, no para toda la bandeja.
 - **Un flujo con Make o Zapier.** Tú lo montas y lo mantienes; el coste depende del volumen de ejecuciones.
+
+Si lees guías que recomiendan reenviar facturas a una dirección de correo que crea páginas en tu base, desconfía: la ayuda oficial de Notion no documenta esa dirección para bases sincronizadas y no hay forma de verificarla.
 
 ### La plantilla Gmail Sync for Notion
 
@@ -169,7 +170,7 @@ La galería de plantillas de Agentes de Notion incluye «Gmail Sync for Notion»
   </tbody>
 </table>
 
-Precios oficiales de `notion.com/pricing` consultados el 26 de diciembre de 2026; se muestran sin descuento anual y pueden cambiar. Los Agentes personalizados gastan primero los créditos Select de su propietario, incluso cuando se comparten; después pueden seguir con créditos de Notion si un administrador financia el agente. Los créditos se reinician cada mes, no se acumulan y, si se agotan, el agente se pausa.
+Precios oficiales de `notion.com/pricing` consultados el 26 de diciembre de 2026; se muestran sin descuento anual y pueden cambiar. Que el conector personal de Gmail esté en cualquier plan no significa que las respuestas de Notion AI sean ilimitadas: en Gratis y Plus son una prueba que se agota y, al terminar, hay que pasar a Business o Enterprise para seguir usando funciones de IA. Los Agentes personalizados gastan primero los créditos Select de su propietario, incluso cuando se comparten; después pueden seguir con créditos de Notion si un administrador financia el agente. Los créditos se reinician cada mes, no se acumulan y, si se agotan, el agente se pausa.
 
 Para que te hagas una idea del gasto, la ayuda oficial estima unas tareas: gestionar la bandeja de entrada ronda los 10 créditos con Auto, frente a unos 85 con Opus 5.5; pulir un correo o redactar una respuesta de atención al cliente ronda los 5 créditos con Auto. Son estimaciones, no una tarifa fija.
 
@@ -197,7 +198,7 @@ También circulan guías de terceros que aseguran que el conector de Gmail exige
 - **Cuando necesitas un archivo íntegro por obligación legal o de cumplimiento.** Un agente no garantiza el registro completo; los equipos regulados ya tenían que salir de Notion Mail el 30 de junio de 2026.
 - **Cuando necesitas leer adjuntos.** Las conexiones de Gmail y Outlook no leen archivos adjuntos, según la ayuda oficial.
 - **Cuando envías correos sensibles.** Deja <code>Requerir confirmación</code> activado y revisa cada borrador; recuerda que quien tenga acceso al agente verá la bandeja conectada.
-- **Cuando solo quieres buscar en tu correo.** El conector personal es suficiente y no gasta créditos de agente.
+- **Cuando solo quieres buscar en tu correo.** El conector personal está en todos los planes y no gasta créditos de agente; eso sí, tus preguntas cuentan para la prueba de IA de tu plan.
 - **Cuando el volumen es alto.** Los agentes gastan créditos Select; pruébalo una semana antes de delegar toda la bandeja.
 
 ## Lista de comprobación para dejar el correo en orden
