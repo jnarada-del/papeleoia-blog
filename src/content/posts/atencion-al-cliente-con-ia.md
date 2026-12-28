@@ -209,6 +209,6 @@ Date un mes de conversaciones reales antes de juzgar: el primero sirve para comp
 
 Si esta noche solo puedes hacer una cosa, escribe las tres respuestas que más repites y guárdalas como respuestas rápidas mañana: notarás el cambio antes de pagar nada.
 
-El resto se lleva con el mismo criterio, una persona aprueba y la IA redacta: el [informe mensual de ventas](/posts/informe-mensual-de-ventas-con-ia/), las [respuestas a reseñas](/posts/responder-resenas-de-google-con-ia/) y los [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/) si lo que te cuesta es escribir los correos de después.
+El resto se lleva con el mismo criterio, una persona aprueba y la IA redacta: el [informe mensual de ventas](/posts/informe-mensual-de-ventas-con-ia/), las [respuestas a reseñas](/posts/responder-resenas-de-google-con-ia/) y los [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/) si lo que te cuesta es escribir los correos de después. Y si tienes que elegir un plan de pago para el agente de IA, [Meta One en WhatsApp Business](/posts/meta-one-whatsapp-business/) compara qué incluye cada uno.
 
 *Última verificación: diciembre de 2026.*

@@ -210,7 +210,7 @@ Al comparar la ayuda de WhatsApp, la ayuda de la plataforma y la documentación 
 ## Preguntas frecuentes
 
 **¿El nombre de usuario de WhatsApp Business cuesta dinero?**
-No aparece como función de pago en la ayuda de WhatsApp: es opcional y se reserva desde la app o la plataforma. No lo confundas con Meta Verified, que sí es una suscripción aparte para la insignia y otros beneficios.
+No aparece como función de pago en la ayuda de WhatsApp: es opcional y se reserva desde la app o la plataforma. No lo confundas con [Meta Verified o Meta One](/posts/meta-one-whatsapp-business/), que son suscripciones aparte para la insignia y otros beneficios; además, la URL web personalizada de Meta One va sincronizada con tu nombre de usuario.
 
 **¿Cuándo podré usar mi nombre de usuario?**
 Meta no publica fechas por país. El despliegue es gradual y recibes un aviso en WhatsApp cuando el usuario queda listo. Hasta entonces, el nombre está reservado y no es visible.
