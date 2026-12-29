@@ -244,6 +244,6 @@ Google los está reemplazando por habilidades. Desde el 17 de noviembre de 2026 
 **¿Puedo usar archivos de Drive o de Gmail como fuente?**
 Sí, con **Fuentes → Añadir desde Drive u otra ubicación** o «@». Puedes limitar dónde busca (Drive, Gmail, Chat, Notebook o la web) y revisar las fuentes usadas al terminar.
 
-Si lo que buscas es el correo, [Gemini en Gmail](/posts/gemini-en-gmail/) explica qué es gratis y cómo activarlo; para hojas de cálculo, [Gemini en Google Sheets](/posts/gemini-en-google-sheets/) repasa la función AI. Los límites de los cuadernos como fuente están en [Gemini Notebook](/posts/gemini-notebook-limites/), y si prefieres redactar correos con otro asistente, [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/) trae prompts y lista de verificación.
+Si lo que buscas es el correo, [Gemini en Gmail](/posts/gemini-en-gmail/) explica qué es gratis y cómo activarlo; para hojas de cálculo, [Gemini en Google Sheets](/posts/gemini-en-google-sheets/) repasa la función AI. Los límites de los cuadernos como fuente están en [Gemini Notebook](/posts/gemini-notebook-limites/), y si prefieres redactar correos con otro asistente, [correos de trabajo con ChatGPT](/posts/correos-de-trabajo-con-chatgpt/) trae prompts y lista de verificación. Para armar las diapositivas, [Gemini en Google Slides](/posts/gemini-en-google-slides/) explica cómo activarlo, crear presentaciones completas y sus límites.
 
 *Última verificación: 25 de diciembre de 2026.*
