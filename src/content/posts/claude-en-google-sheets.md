@@ -262,6 +262,6 @@ Anthropic dice que no usa el contenido para entrenar y que el uso de datos cumpl
 **¿Puedo usar Claude Sheets con una cuenta gratuita?**
 Sí: salió de la beta el 17 de diciembre de 2026 y está en todos los planes, incluido Gratis; consume los límites de tu plan.
 
-Si trabajas con Excel, [Claude en Excel](/posts/claude-en-excel/) explica el complemento para Microsoft 365 y sus fallos conocidos. En la misma hoja, [Gemini en Google Sheets](/posts/gemini-en-google-sheets/) repasa qué plan lo incluye y cómo funciona `=AI()`. Si ya pagas ChatGPT, [ChatGPT en Excel](/posts/chatgpt-en-excel/) cuenta cómo instalar su complemento. Y si se rompe una tabla pegada desde un chat, [cómo pegar una tabla de ChatGPT en Excel](/posts/como-pegar-una-tabla-de-chatgpt-en-excel/) tiene el método.
+Si trabajas con Excel, [Claude en Excel](/posts/claude-en-excel/) explica el complemento para Microsoft 365 y sus fallos conocidos. En la misma hoja, [Gemini en Google Sheets](/posts/gemini-en-google-sheets/) repasa qué plan lo incluye y cómo funciona `=AI()`. Si ya pagas ChatGPT, [ChatGPT en Excel](/posts/chatgpt-en-excel/) cuenta cómo instalar su complemento. Y si se rompe una tabla pegada desde un chat, [cómo pegar una tabla de ChatGPT en Excel](/posts/como-pegar-una-tabla-de-chatgpt-en-excel/) tiene el método. Y si usas el complemento de OpenAI en la misma hoja, [ChatGPT en Google Sheets](/posts/chatgpt-en-google-sheets/) reúne instalación, planes y límites.
 
 *Última verificación: 26 de diciembre de 2026.*
