@@ -39,7 +39,7 @@ Notion no publica la cifra, y en diciembre de 2026 sigue sin hacerlo: la ayuda e
     <tr><td>Usar un bloque de IA o una propiedad de Autocompletado</td><td>Sí</td><td>Úsalo cuando de verdad necesites el resultado, no como prueba</td></tr>
     <tr><td>Hacer una pregunta al chat del Agente</td><td>Sí</td><td>Menciona la página con @ para acotar y obtener una respuesta útil a la primera</td></tr>
     <tr><td>Pulsar «Reintentar» sobre una respuesta</td><td>Sí, y cuenta como una respuesta adicional</td><td>Si el resultado no sirve, cambia el texto de la petición en vez de reintentar a ciegas</td></tr>
-    <tr><td>Mirar créditos en `Configuración` → `IA de Notion` → `Yo`</td><td>No aplica: ese contador es solo para Business y Enterprise</td><td>En Gratuito y Plus no hay contador; calcula tú cuántas peticiones llevas</td></tr>
+    <tr><td>Mirar créditos en <code>Configuración</code> → <code>IA de Notion</code> → <code>Yo</code></td><td>No aplica: ese contador es solo para Business y Enterprise</td><td>En Gratuito y Plus no hay contador; calcula tú cuántas peticiones llevas</td></tr>
   </tbody>
 </table>
 

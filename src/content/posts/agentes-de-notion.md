@@ -49,7 +49,7 @@ El Agente de Notion es un asistente bajo pedido: trabaja para ti, con tus permis
   <tbody>
     <tr><td>Quién lo activa</td><td>Tú, o una rutina programada</td><td>Un activador, una frecuencia o una @mención</td></tr>
     <tr><td>Para quién trabaja</td><td>Para ti</td><td>Para todo el equipo con quien lo compartes</td></tr>
-    <tr><td>Qué contexto ve</td><td>La página actual, las @menciones, «Todas las fuentes» y los servidores MCP conectados</td><td>Solo páginas, bases de datos y apps añadidas en `Herramientas y acceso`</td></tr>
+    <tr><td>Qué contexto ve</td><td>La página actual, las @menciones, «Todas las fuentes» y los servidores MCP conectados</td><td>Solo páginas, bases de datos y apps añadidas en <code>Herramientas y acceso</code></td></tr>
     <tr><td>Para qué sirve</td><td>Crear y editar páginas y bases, buscar, redactar, correo, calendario, archivos</td><td>Informes periódicos, clasificar solicitudes, actualizar registros, responder en Slack</td></tr>
     <tr><td>Coste</td><td>Standard en Auto; Select si eliges modelo</td><td>Select del propietario (o créditos de Notion si el espacio lo financia)</td></tr>
   </tbody>
@@ -111,7 +111,7 @@ Las @menciones dentro de las instrucciones no dan acceso: además de nombrar la 
     <tr><th>Tipo</th><th>Ejemplos</th><th>Qué revisar</th></tr>
   </thead>
   <tbody>
-    <tr><td>Programación recurrente</td><td>Cada día, semana, mes o año, a una hora y zona horaria concretas</td><td>La próxima hora de ejecución que muestra `Activadores`</td></tr>
+    <tr><td>Programación recurrente</td><td>Cada día, semana, mes o año, a una hora y zona horaria concretas</td><td>La próxima hora de ejecución que muestra <code>Activadores</code></td></tr>
     <tr><td>Eventos de Notion</td><td>Se añade un comentario; se agrega o elimina una página en una base; se actualiza una propiedad; termina una reunión del Anotador de Notion</td><td>Filtros por valor de propiedad o por vista de la base</td></tr>
     <tr><td>Eventos de Slack</td><td>Un mensaje en un canal, una reacción con emoji o una mención al agente</td><td>Que un administrador haya conectado Slack al espacio; canales concretos; respuestas en hilos; palabras clave</td></tr>
     <tr><td>@mención</td><td>En páginas, propiedades de base de datos y comentarios</td><td>Que el agente esté añadido al recurso que debe leer</td></tr>
