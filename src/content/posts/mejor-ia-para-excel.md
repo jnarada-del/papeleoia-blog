@@ -195,6 +195,6 @@ Si después de las pruebas el problema es que el botón no aparece, la guía de 
 
 Si el uso que le vas a dar es el informe del mes, [informe mensual de ventas con IA](/posts/informe-mensual-de-ventas-con-ia/) muestra el reparto que funciona en un negocio pequeño: la hoja calcula, la IA redacta y tú compruebas. Y si lo que revisas son documentos y no celdas, [Gemini Notebook para trabajo real](/posts/gemini-notebook-limites/) explica dónde están sus límites hoy.
 
-Queda una decisión pequeña: elige una herramienta, corre las siete pruebas en una copia de tu libro real y anota cuántas pasa. Con ese número ya no hace falta otra comparativa.
+Queda una decisión pequeña: elige una herramienta, corre las siete pruebas en una copia de tu libro real y anota cuántas pasa. Con ese número ya no hace falta otra comparativa. Si te interesa Gemini, [Gemini en Excel](/posts/gemini-en-excel/) aclara por qué no tiene complemento oficial en Excel y qué caminos sí funcionan.
 
 *Última verificación: diciembre de 2026.*
