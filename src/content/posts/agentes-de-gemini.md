@@ -260,6 +260,6 @@ Pide permiso antes: No permitir, Permitir una vez o Permitir siempre. «Permitir
 **¿Se puede compartir la conversación con el agente?**
 No. La ayuda dice que la función Agente impide crear un enlace público para compartirla.
 
-Si lo que buscas es Gemini dentro de tus documentos, [Gemini en Google Docs](/posts/gemini-en-google-docs/) repasa la activación, los planes y las habilidades, y [Gemini en Google Slides](/posts/gemini-en-google-slides/) explica cómo crear y editar presentaciones completas. Para comparar con las tareas programadas de OpenAI, [ChatGPT tareas programadas](/posts/chatgpt-tareas-programadas/) detalla límites y eventos, y [ChatGPT Work y el modo agente](/posts/chatgpt-work-y-modo-agente/) cuenta qué cambió en diciembre.
+Si lo que buscas es Gemini dentro de tus documentos, [Gemini en Google Docs](/posts/gemini-en-google-docs/) repasa la activación, los planes y las habilidades, y [Gemini en Google Slides](/posts/gemini-en-google-slides/) explica cómo crear y editar presentaciones completas. Para comparar con las tareas programadas de OpenAI, [ChatGPT tareas programadas](/posts/chatgpt-tareas-programadas/) detalla límites y eventos, y [ChatGPT Work y el modo agente](/posts/chatgpt-work-y-modo-agente/) cuenta qué cambió en diciembre. Y si lo que buscas es un plan de equipo, [Gemini for Business](/posts/gemini-for-business/) reúne los precios y cuotas de Workspace y de los planes Team.
 
 *Última verificación: 30 de diciembre de 2026.*
