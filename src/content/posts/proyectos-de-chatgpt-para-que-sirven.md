@@ -167,7 +167,7 @@ No montes cinco proyectos el primer día. Elige la tarea que repites cada semana
 
 Lo que no conviene es seguir pegando el mismo contexto cada lunes. Ese trabajo ya lo puede hacer un proyecto. Y si la tarea no es solo redactar sino producir un entregable (diapositivas, un archivo en la nube, un sitio), ChatGPT Work —que desde diciembre de 2026 vive dentro de la misma conversación— es la pieza siguiente: [ChatGPT Work y el modo agente: qué cambió y cómo usarlo](/posts/chatgpt-work-y-modo-agente/).
 
-Y si quieres que ese proyecto revise algo cada semana sin abrir el chat, [ChatGPT tareas programadas](/posts/chatgpt-tareas-programadas/) advierte de una limitación de archivos de proyecto que conviene probar antes.
+Y si quieres que ese proyecto revise algo cada semana sin abrir el chat, [ChatGPT tareas programadas](/posts/chatgpt-tareas-programadas/) advierte de una limitación de archivos de proyecto que conviene probar antes. Si el proyecto es para un equipo, [ChatGPT Business](/posts/chatgpt-business/) compara licencias y límites.
 
 ---
 

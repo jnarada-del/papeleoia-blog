@@ -185,7 +185,7 @@ Sí. Abre un chat nuevo y elige Temporal o Chat temporal. Antes de escribir, com
 
 Vuelve a abrir el chat: puede que necesite una respuesta, un inicio de sesión o tu aprobación. Si el navegador en la nube pide entrar, toma el control y escribe tus credenciales tú. Antes de reintentar tras pulsar Detener, comprueba si el archivo se guardó o el mensaje se envió.
 
-Si quieres que Work ejecute algo sin que abras el chat, [ChatGPT tareas programadas](/posts/chatgpt-tareas-programadas/) reúne la página Programadas, los límites por plan y los disparadores de Gmail, Slack y GitHub. Y para comparar con el asistente continuo de Google, [Agente de Gemini](/posts/agentes-de-gemini/) repasa cómo activarlo y sus límites.
+Si quieres que Work ejecute algo sin que abras el chat, [ChatGPT tareas programadas](/posts/chatgpt-tareas-programadas/) reúne la página Programadas, los límites por plan y los disparadores de Gmail, Slack y GitHub. Y para comparar con el asistente continuo de Google, [Agente de Gemini](/posts/agentes-de-gemini/) repasa cómo activarlo y sus límites. Y si vas a pagar un plan de equipo para varias personas, [ChatGPT Business](/posts/chatgpt-business/) reúne precios por licencia, límites compartidos con Codex y las páginas oficiales que se contradicen.
 
 ---
 
