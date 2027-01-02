@@ -201,7 +201,7 @@ Cuando el correo lleva un documento adjunto para un cliente de otro país, el pa
 
 Si tu cuenta es de Gmail, la alternativa integrada es [Gemini en Gmail](/posts/gemini-en-gmail/): repasa qué funciones son gratis en español, cómo se activan en España y cómo se apagan. Para editar o crear el documento que acompaña al correo, [Gemini en Google Docs](/posts/gemini-en-google-docs/) explica qué planes lo incluyen, cómo activarlo y qué límites tiene.
 
-Si además quieres que ChatGPT vigile un buzón de Gmail o resuma los correos nuevos a una hora fija, [ChatGPT tareas programadas](/posts/chatgpt-tareas-programadas/) cubre los disparadores por evento y sus límites.
+Si además quieres que ChatGPT vigile un buzón de Gmail o resuma los correos nuevos a una hora fija, [ChatGPT tareas programadas](/posts/chatgpt-tareas-programadas/) cubre los disparadores por evento y sus límites. Y si tu correo está en Outlook de Microsoft 365 y prefieres a Claude dentro de la bandeja, [Claude en Outlook](/posts/claude-en-outlook/) repasa el complemento oficial: instalación, consentimiento de Graph y límites.
 
 ---
 
