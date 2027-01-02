@@ -261,6 +261,6 @@ Está listada para español (es-419), no español de España; el panel lateral s
 **¿Qué alternativa oficial tengo si quiero quedarme en Excel?**
 Copilot en Excel, ChatGPT para Excel y Claude para Excel. Los tres trabajan sobre el libro abierto; sus planes y límites están en las guías enlazadas.
 
-Si quieres ver la ruta completa en Hojas de cálculo, [Gemini en Google Sheets](/posts/gemini-en-google-sheets/) repasa activación, planes y límites; [Claude en Excel](/posts/claude-en-excel/) y [ChatGPT en Excel](/posts/chatgpt-en-excel/) explican los complementos oficiales que sí viven dentro de Excel; y [mejor IA para Excel](/posts/mejor-ia-para-excel/) propone siete pruebas antes de pagar otra licencia.
+Si quieres ver la ruta completa en Hojas de cálculo, [Gemini en Google Sheets](/posts/gemini-en-google-sheets/) repasa activación, planes y límites; [Claude en Excel](/posts/claude-en-excel/) y [ChatGPT en Excel](/posts/chatgpt-en-excel/) explican los complementos oficiales que sí viven dentro de Excel; y [mejor IA para Excel](/posts/mejor-ia-para-excel/) propone siete pruebas antes de pagar otra licencia. Para el asistente de Microsoft dentro de Excel, [Copilot en Excel](/posts/copilot-en-excel/) repasa los tres modos, los modelos GPT y Claude y los límites técnicos.
 
 *Última verificación: 31 de diciembre de 2026.*
