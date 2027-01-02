@@ -10,7 +10,7 @@ tags:
   - ia
   - hojas de cálculo
   - verificación
-heroImage: "/images/hero-copilot-excel.jpg"
+heroImage: "/images/hero-copilot-excel-guia.jpg"
 draft: false
 ---
 
